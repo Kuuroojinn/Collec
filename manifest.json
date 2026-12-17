@@ -1,0 +1,16 @@
+{
+  "name": "Collec - Ma Collection",
+  "short_name": "Collec",
+  "start_url": "/Collec/",
+  "scope": "/Collec/",
+  "display": "standalone",
+  "background_color": "#11111b",
+  "theme_color": "#11111b",
+  "icons": [
+    {
+      "src": "/Collec/img/controller.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
