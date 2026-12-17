@@ -728,5 +728,55 @@
     "Author": "Various",
     "Format": "Full-Size",
     "Saga": "Simpson Horror Show"
+  },
+  {
+    "Photo": "<img src='https://sceneario.com/wp-content/uploads/2025/06/BerserkPrestige1_couv.jpg' width='150'>",
+    "Title": "Berserk Prestige T01",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Seinen",
+    "Author": "Kentaro Miura",
+    "Format": "Full-Size",
+    "Saga": "Berserk"
+  },
+  {
+    "Photo": "<img src='https://la-ribambulle.com/wp-content/uploads/2025/08/berserk-edition-prestige-02.jpg' width='150'>",
+    "Title": "Berserk Prestige T02",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Seinen",
+    "Author": "Kentaro Miura",
+    "Format": "Full-Size",
+    "Saga": "Berserk"
+  },
+  {
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmN3CBDvNx4VtKI0QKOg1Kv7tSr1rmXRuXMTlHUlYpbBRGWDaWbJCinRd-&s=10' width='150'>",
+    "Title": "Berserk Prestige T03",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Seinen",
+    "Author": "Kentaro Miura",
+    "Format": "Full-Size",
+    "Saga": "Berserk"
+  },
+  {
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTAwuG9r4At4oe_eNYhkbUnVXzGpQupBQjLsyyMX5RdNgrn_9N8ZQB9niyg&s=10' width='150'>",
+    "Title": "Berserk Prestige T04",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Seinen",
+    "Author": "Kentaro Miura",
+    "Format": "Full-Size",
+    "Saga": "Berserk"
+  },
+  {
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhr5Oi-YFQVVxXHf14AEne4biccepl0rZTXCN1Lz0r9g&s' width='150'>",
+    "Title": "Berserk Prestige T05",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Seinen",
+    "Author": "Kentaro Miura",
+    "Format": "Full-Size",
+    "Saga": "Berserk"
   }
 ]
