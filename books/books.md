@@ -68,8 +68,8 @@
     <span class="book-icon">🇯🇵</span>
     <a href="mangas/mangas.html">Mangas</a>
     <div class="sub-links">
-      <a href="mangas/shonens.html">Shonens</a>
-      <a href="mangas/seinens.html">Seinens</a>
+      <a href="mangas/shonens/shonens.html">Shonens</a>
+      <a href="mangas/seinens/seinens.html">Seinens</a>
     </div>
   </div>
 
@@ -78,8 +78,8 @@
     <span class="book-icon">🦸</span>
     <a href="comics/comics.html">Comics</a>
     <div class="sub-links">
-      <a href="comics/marvel.html">Marvel</a>
-      <a href="comics/dc.html">DC</a>
+      <a href="comics/marvel/marvel.html">Marvel</a>
+      <a href="comics/dc/dc.html">DC</a>
     </div>
   </div>
 
