@@ -1,512 +1,502 @@
 [
-	{
-		"Photo": "<img src='' width='150'>",
-		"Title": "",
-		"ISBN": "",
-		"Genre": "",
-		"Sub-genre": "",
-		"Author": "",
-		"Format": "",
-		"Saga": ""
-	},
-	{
-		"Photo": "<img src='https://m.media-amazon.com/images/I/91DR-rYsJ5L.jpg' width='150'>",
-		"Title": "Dr. Stone T 07",
-		"ISBN": "978-2-344-03631-0",
-		"Genre": "Manga",
-		"Sub-genre": "Shonen",
-		"Author": "Inagaki / Boichi",
-		"Format": "Pocket",
-		"Saga": "Dr. Stone"
-	},
-	{
-		"Photo": "<img src='https://static.fnac-static.com/multimedia/PE/Images/FR/NR/20/fd/dd/14548256/1507-1/tsp20250901075253/Soichi.jpg' width='150'>",
-		"Title": "Soïchi",
-		"ISBN": "978-2-38281-146-7",
-		"Genre": "Manga",
-		"Sub-genre": "Seinen",
-		"Author": "Junji Ito",
-		"Format": "Full-Size",
-		"Saga": ""
-	},
-	{
-		"Photo": "<img src='https://m.media-amazon.com/images/I/711hUvzvB7L._AC_UF1000,1000_QL80_.jpg' width='150'>",
-		"Title": "House of Leaves (english ver)",
-		"ISBN": "978-0375703768",
-		"Genre": "Roman",
-		"Sub-genre": "Thriller",
-		"Author": "Mark Z. Danielewski",
-		"Format": "Full-Size",
-		"Saga": ""
-	},
-	{
-		"Photo": "<img src='https://m.media-amazon.com/images/I/81i4h9uNnuL.jpg' width='150'>",
-		"Title": "Killing Joke",
-		"ISBN": "978-2-3657-7347-8",
-		"Genre": "Comics",
-		"Sub-genre": "DC",
-		"Author": "Alan Moore - Brian Bolland",
-		"Format": "Full-Size",
-		"Saga": "Batman"
-	},
-	{
-		"Photo": "<img src='https://m.media-amazon.com/images/I/810t+ikp6wL._AC_UF1000,1000_QL80_.jpg' width='150'>",
-		"Title": "Deadpool Massacre Deadpool",
-		"ISBN": "978-2-8094-5331-7",
-		"Genre": "Comics",
-		"Sub-genre": "Marvel",
-		"Author": "Culenn Bunn - Salva Espin",
-		"Format": "Full-Size",
-		"Saga": "Deadpool"
-	},
-	{
-		"Photo": "<img src='https://products-images.di-static.com/image/stuart-codling-little-book-of-lamborghini/9782809920574-475x500-1.webp' width='150'>",
-		"Title": "Little Book of Lamborghini",
-		"ISBN": "978-2-8099-2057-4",
-		"Genre": "Doc",
-		"Sub-genre": "Car",
-		"Author": "Stuart Codling",
-		"Format": "Pocket",
-		"Saga": "Little Book of"
-	},
-	{
-		"Photo": "<img src='https://images.epagine.fr/754/9782364807754_1_75.jpg' width='150'>",
-		"Title": "Les Simspon Horror Show T01",
-		"ISBN": "9782364807754",
-		"Genre": "BD",
-		"Sub-genre": "Simpson",
-		"Author": "Various",
-		"Format": "Full-Size",
-		"Saga": "Simpson Horror Show"
-	},
-	{
-		"Photo": "<img src='https://m.media-amazon.com/images/I/819PtFaYzaL.jpg' width='150'>",
-		"Title": "The Jojolands T01",
-		"ISBN": "978-2-413-08421-1",
-		"Genre": "Manga",
-		"Sub-genre": "Shonen",
-		"Author": "Hirohiko Akari",
-		"Format": "Pocket",
-		"Saga": "JJBA"
-	},
-	{
-		"Photo": "<img src='https://m.media-amazon.com/images/I/91thFF83Y1L.jpg' width='150'>",
-		"Title": "The Jojolands T02",
-		"ISBN": "978-2-413-08530-0",
-		"Genre": "Manga",
-		"Sub-genre": "Shonen",
-		"Author": "Hirohiko Araki",
-		"Format": "Pocket",
-		"Saga": "JJBA"
-	},
-	{
-		"Photo": "<img src='https://m.media-amazon.com/images/I/810eFj0IgoL.jpg' width='150'>",
-		"Title": "The Jojolands T03",
-		"ISBN": "978-2-413-08531-7",
-		"Genre": "Manga",
-		"Sub-genre": "Shonen",
-		"Author": "Hirohiko Araki",
-		"Format": "Pocket",
-		"Saga": "JJBA"
-	},
-	{
-		"Photo": "<img src='https://m.media-amazon.com/images/I/91xXIE228JL.jpg' width='150'>",
-		"Title": "The Jojolands T04",
-		"ISBN": "978-2-413-08810-3",
-		"Genre": "Manga",
-		"Sub-genre": "Shonen",
-		"Author": "Hirohiko Araki",
-		"Format": "Pocket",
-		"Saga": "JJBA"
-	},
-	{
-		"Photo": "<img src='https://static.fnac-static.com/multimedia/PE/Images/FR/NR/25/61/1c/18637093/1507-1/tsp20250620092236/The-Jojolands-T05.jpg' width='150'>",
-		"Title": "The Jojolands T05",
-		"ISBN": "978-2-413-08915-5",
-		"Genre": "Manga",
-		"Sub-genre": "Shonen",
-		"Author": "Hirohiko Araki",
-		"Format": "Pocket",
-		"Saga": "JJBA"
-	},
-	{
-		"Photo": "<img src='https://m.media-amazon.com/images/I/71cy6uG52xL._AC_UF1000,1000_QL80_.jpg' width='150'>",
-		"Title": "Death Note - Black Edition T01",
-		"ISBN": "",
-		"Genre": "Manga",
-		"Sub-genre": "Seinen",
-		"Author": "Ohba - Obata",
-		"Format": "Full-Size",
-		"Saga": "Death Note"
-	},
-	{
-		"Photo": "<img src='https://cdn.cultura.com/cdn-cgi/image/width=830/media/pim/TITELIVE/30_9782505009061_1_75.jpg' width='150'>",
-		"Title": "Death Note - Black Edition T02",
-		"ISBN": "",
-		"Genre": "Manga",
-		"Sub-genre": "Seinen",
-		"Author": "Ohba - Obata",
-		"Format": "Full-Size",
-		"Saga": "Death Note"
-	},
-	{
-		"Photo": "<img src='https://m.media-amazon.com/images/I/51Y2uWvMB-L._AC_UF1000,1000_QL80_.jpg' width='150'>",
-		"Title": "Death Note - Black Edition T03",
-		"ISBN": "",
-		"Genre": "Manga",
-		"Sub-genre": "Seinen",
-		"Author": "Ohba - Obata",
-		"Format": "Full-Size",
-		"Saga": "Death Note"
-	},
-	{
-		"Photo": "<img src='https://m.media-amazon.com/images/I/81O8gD-RkcL.jpg' width='150'>",
-		"Title": "Death Note - Black Edition T04",
-		"ISBN": "",
-		"Genre": "Manga",
-		"Sub-genre": "Seinen",
-		"Author": "Ohba - Obata",
-		"Format": "Full-Size",
-		"Saga": "Death Note"
-	},
-	{
-		"Photo": "<img src='https://m.media-amazon.com/images/I/71suL4tsWDL._AC_UF1000,1000_QL80_.jpg' width='150'>",
-		"Title": "Death Note - Black Edition T05",
-		"ISBN": "",
-		"Genre": "Manga",
-		"Sub-genre": "Seinen",
-		"Author": "Ohba - Obata",
-		"Format": "Full-Size",
-		"Saga": "Death Note"
-	},
-	{
-		"Photo": "<img src='https://bdi.dlpdomain.com/album/9782505010951/couv/M266x333/death-note-black-edition-t6.jpg' width='150'>",
-		"Title": "Death Note - Black Edition T06",
-		"ISBN": "",
-		"Genre": "Manga",
-		"Sub-genre": "Seinen",
-		"Author": "Ohba - Obata",
-		"Format": "Full-Size",
-		"Saga": "Death Note"
-	},
-	{
-		"Photo": "<img src='https://m.media-amazon.com/images/I/81yvVHfAgJL.jpg' width='150'>",
-		"Title": "Death Note - Short Stories",
-		"ISBN": "",
-		"Genre": "Manga",
-		"Sub-genre": "Seinen",
-		"Author": "Ohba - Obata",
-		"Format": "Pocket",
-		"Saga": "Death Note"
-	},
-	{
-		"Photo": "<img src='https://bdi.dlpdomain.com/album/9782505004523-couv-M480x676.jpg' width='150'>",
-		"Title": "Death Note T13",
-		"ISBN": "",
-		"Genre": "Manga",
-		"Sub-genre": "Seinen",
-		"Author": "Ohba - Obata",
-		"Format": "Pocket",
-		"Saga": "Death Note"
-	},
-	{
-		"Photo": "<img src='https://m.media-amazon.com/images/I/81Njj-EDROL.jpg' width='150'>",
-		"Title": "Phantom Blood T01",
-		"ISBN": "",
-		"Genre": "Manga",
-		"Sub-genre": "Shonen",
-		"Author": "Hirohiko Araki",
-		"Format": "Pocket",
-		"Saga": "JJBA"
-	},
-	{
-		"Photo": "<img src='https://static.fnac-static.com/multimedia/Images/FR/NR/d2/cf/5a/5951442/1507-1/tsp20230720104201/Jojo-s-Phantom-Blood-T02.jpg' width='150'>",
-		"Title": "Phantom Blood T02",
-		"ISBN": "",
-		"Genre": "Manga",
-		"Sub-genre": "Shonen",
-		"Author": "Horihiko Araki",
-		"Format": "Pocket",
-		"Saga": "JJBA"
-	},
-	{
-		"Photo": "<img src='https://m.media-amazon.com/images/I/91rN7KUWulL._AC_UF1000,1000_QL80_.jpg' width='150'>",
-		"Title": "Phantom Blood T03",
-		"ISBN": "",
-		"Genre": "Manga",
-		"Sub-genre": "Shonen",
-		"Author": "Hirohiko Araki",
-		"Format": "Pocket",
-		"Saga": "JJBA"
-	},
-	{
-		"Photo": "<img src='https://m.media-amazon.com/images/I/81om67PCHZL.jpg' width='150'>",
-		"Title": "Deadpool Samurai",
-		"ISBN": "",
-		"Genre": "Manga",
-		"Sub-genre": "Shonen",
-		"Author": "Kasama - Uesugi",
-		"Format": "Pocket",
-		"Saga": "Deadpool"
-	},
-	{
-		"Photo": "<img src='https://m.media-amazon.com/images/I/71280feJbdL._AC_UF1000,1000_QL80_.jpg' width='150'>",
-		"Title": "Dr. Stone T 01",
-		"ISBN": "",
-		"Genre": "Manga",
-		"Sub-genre": "Shonen",
-		"Author": "Inagaki / Boichi",
-		"Format": "Pocket",
-		"Saga": "Dr. Stone"
-	},
-	{
-		"Photo": "<img src='https://m.media-amazon.com/images/I/91N8XRozPRL.jpg' width='150'>",
-		"Title": "Dr. Stone T 02",
-		"ISBN": "",
-		"Genre": "Manga",
-		"Sub-genre": "Shonen",
-		"Author": "Inagaki / Boichi",
-		"Format": "Pocket",
-		"Saga": "Dr. Stone"
-	},
-	{
-		"Photo": "<img src='https://m.media-amazon.com/images/I/916TSoZZYPL.jpg' width='150'>",
-		"Title": "Dr. Stone T 03",
-		"ISBN": "",
-		"Genre": "Manga",
-		"Sub-genre": "Shonen",
-		"Author": "Inagaki / Boichi",
-		"Format": "Pocket",
-		"Saga": "Dr. Stone"
-	},
-	{
-		"Photo": "<img src='https://m.media-amazon.com/images/I/91FVu6WJz7L._UF1000,1000_QL80_.jpg' width='150'>",
-		"Title": "Dr. Stone T 04",
-		"ISBN": "",
-		"Genre": "Manga",
-		"Sub-genre": "Shonen",
-		"Author": "Inagaki / Boichi",
-		"Format": "Pocket",
-		"Saga": "Dr. Stone"
-	},
-	{
-		"Photo": "<img src='https://m.media-amazon.com/images/I/71InyYDdOlL._AC_UF1000,1000_QL80_.jpg' width='150'>",
-		"Title": "Dr. Stone T 05",
-		"ISBN": "",
-		"Genre": "Manga",
-		"Sub-genre": "Shonen",
-		"Author": "Inagaki / Boichi",
-		"Format": "Pocket",
-		"Saga": "Dr. Stone"
-	},
-	{
-		"Photo": "<img src='https://m.media-amazon.com/images/I/91qVxXVVaEL._AC_UF1000,1000_QL80_.jpg' width='150'>",
-		"Title": "Dr. Stone T 06",
-		"ISBN": "",
-		"Genre": "Manga",
-		"Sub-genre": "Shonen",
-		"Author": "Inagaki / Boichi",
-		"Format": "Pocket",
-		"Saga": "Dr. Stone"
-	},
-	{
-		"Photo": "<img src='https://m.media-amazon.com/images/I/71JRtBZaEKL._AC_UF1000,1000_QL80_.jpg' width='150'>",
-		"Title": "Dr. Stone T 08",
-		"ISBN": "",
-		"Genre": "Manga",
-		"Sub-genre": "Shonen",
-		"Author": "Inagaki / Boichi",
-		"Format": "Pocket",
-		"Saga": "Dr. Stone"
-	},
-	{
-		"Photo": "<img src='https://m.media-amazon.com/images/I/91aHBymTnXL._UF1000,1000_QL80_.jpg' width='150'>",
-		"Title": "Dr. Stone T 09",
-		"ISBN": "",
-		"Genre": "Manga",
-		"Sub-genre": "Shonen",
-		"Author": "Inagaki / Boichi",
-		"Format": "Pocket",
-		"Saga": "Dr. Stone"
-	},
-	{
-		"Photo": "<img src='https://m.media-amazon.com/images/I/91YVf55ZSnL.jpg' width='150'>",
-		"Title": "Dr. Stone T 10",
-		"ISBN": "",
-		"Genre": "Manga",
-		"Sub-genre": "Shonen",
-		"Author": "Inagaki / Boichi",
-		"Format": "Pocket",
-		"Saga": "Dr. Stone"
-	},
-	{
-		"Photo": "<img src='https://m.media-amazon.com/images/I/717Xz+NCGmL._AC_UF1000,1000_QL80_.jpg' width='150'>",
-		"Title": "Dr. Stone T 11",
-		"ISBN": "",
-		"Genre": "Manga",
-		"Sub-genre": "Shonen",
-		"Author": "Inagaki / Boichi",
-		"Format": "Pocket",
-		"Saga": "Dr. Stone"
-	},
-	{
-		"Photo": "<img src='https://m.media-amazon.com/images/I/91eou6cTO5L.jpg' width='150'>",
-		"Title": "Dr. Stone T 12",
-		"ISBN": "",
-		"Genre": "Manga",
-		"Sub-genre": "Shonen",
-		"Author": "Inagaki / Boichi",
-		"Format": "Pocket",
-		"Saga": "Dr. Stone"
-	},
-	{
-		"Photo": "<img src='https://m.media-amazon.com/images/I/81bx7MFwtiL._AC_UF894,1000_QL80_.jpg' width='150'>",
-		"Title": "Dr. Stone T 13",
-		"ISBN": "",
-		"Genre": "Manga",
-		"Sub-genre": "Shonen",
-		"Author": "Inagaki / Boichi",
-		"Format": "Pocket",
-		"Saga": "Dr. Stone"
-	},
-	{
-		"Photo": "<img src='https://m.media-amazon.com/images/I/816Ma-bVcXL._AC_UF1000,1000_QL80_.jpg' width='150'>",
-		"Title": "Dr. Stone T 14",
-		"ISBN": "",
-		"Genre": "Manga",
-		"Sub-genre": "Shonen",
-		"Author": "Inagaki / Boichi",
-		"Format": "Pocket",
-		"Saga": "Dr. Stone"
-	},
-	{
-		"Photo": "<img src='https://m.media-amazon.com/images/I/81ChKQqFtGS.jpg' width='150'>",
-		"Title": "Dr. Stone T 15",
-		"ISBN": "",
-		"Genre": "Manga",
-		"Sub-genre": "Shonen",
-		"Author": "Inagaki / Boichi",
-		"Format": "Pocket",
-		"Saga": "Dr. Stone"
-	},
-	{
-		"Photo": "<img src='https://m.media-amazon.com/images/I/81HrdY3LZjL.jpg' width='150'>",
-		"Title": "Dr. Stone T 16",
-		"ISBN": "",
-		"Genre": "Manga",
-		"Sub-genre": "Shonen",
-		"Author": "Inagaki / Boichi",
-		"Format": "Pocket",
-		"Saga": "Dr. Stone"
-	},
-	{
-		"Photo": "<img src='https://m.media-amazon.com/images/I/91vPI6+BlXL.jpg' width='150'>",
-		"Title": "Dr. Stone T 17",
-		"ISBN": "",
-		"Genre": "Manga",
-		"Sub-genre": "Shonen",
-		"Author": "Inagaki / Boichi",
-		"Format": "Pocket",
-		"Saga": "Dr. Stone"
-	},
-	{
-		"Photo": "<img src='https://m.media-amazon.com/images/I/81J5H-0DBXS.jpg' width='150'>",
-		"Title": "Dr. Stone T 18",
-		"ISBN": "",
-		"Genre": "Manga",
-		"Sub-genre": "Shonen",
-		"Author": "Inagaki / Boichi",
-		"Format": "Pocket",
-		"Saga": "Dr. Stone"
-	},
-	{
-		"Photo": "<img src='https://m.media-amazon.com/images/I/71Vl6+Li3VL._AC_UF1000,1000_QL80_.jpg' width='150'>",
-		"Title": "Dr. Stone T 19",
-		"ISBN": "",
-		"Genre": "Manga",
-		"Sub-genre": "Shonen",
-		"Author": "Inagaki / Boichi",
-		"Format": "Pocket",
-		"Saga": "Dr. Stone"
-	},
-	{
-		"Photo": "<img src='https://m.media-amazon.com/images/I/81cktGsW1+L._UF1000,1000_QL80_.jpg' width='150'>",
-		"Title": "Dr. Stone T 20",
-		"ISBN": "",
-		"Genre": "Manga",
-		"Sub-genre": "Shonen",
-		"Author": "Inagaki / Boichi",
-		"Format": "Pocket",
-		"Saga": "Dr. Stone"
-	},
-	{
-		"Photo": "<img src='https://m.media-amazon.com/images/I/81Yo7RBx1bL._UF1000,1000_QL80_.jpg' width='150'>",
-		"Title": "Dr. Stone T 21",
-		"ISBN": "",
-		"Genre": "Manga",
-		"Sub-genre": "Shonen",
-		"Author": "Inagaki / Boichi",
-		"Format": "Pocket",
-		"Saga": "Dr. Stone"
-	},
-	{
-		"Photo": "<img src='https://m.media-amazon.com/images/I/81c7UVdZe-L.jpg' width='150'>",
-		"Title": "Dr. Stone T 22",
-		"ISBN": "",
-		"Genre": "Manga",
-		"Sub-genre": "Shonen",
-		"Author": "Inagaki / Boichi",
-		"Format": "Pocket",
-		"Saga": "Dr. Stone"
-	},
-	{
-		"Photo": "<img src='https://m.media-amazon.com/images/I/71FFQuNaAwL._AC_UF1000,1000_QL80_.jpg' width='150'>",
-		"Title": "Dr. Stone T 23",
-		"ISBN": "",
-		"Genre": "Manga",
-		"Sub-genre": "Shonen",
-		"Author": "Inagaki / Boichi",
-		"Format": "Pocket",
-		"Saga": "Dr. Stone"
-	},
-	{
-		"Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKn73WNv5uAEPP64MvOmAsYFqFejJ91BJNRw&s' width='150'>",
-		"Title": "Dr. Stone T 24",
-		"ISBN": "",
-		"Genre": "Manga",
-		"Sub-genre": "Shonen",
-		"Author": "Inagaki / Boichi",
-		"Format": "Pocket",
-		"Saga": "Dr. Stone"
-	},
-	{
-		"Photo": "<img src='https://static.fnac-static.com/multimedia/PE/Images/FR/NR/4d/14/e9/15275085/1507-1/tsp20251101081431/Dr-Stone-Tome-25.jpg' width='150'>",
-		"Title": "Dr. Stone T 25",
-		"ISBN": "",
-		"Genre": "Manga",
-		"Sub-genre": "Shonen",
-		"Author": "Inagaki / Boichi",
-		"Format": "Pocket",
-		"Saga": "Dr. Stone"
-	},
-	{
-		"Photo": "<img src='https://static.fnac-static.com/multimedia/PE/Images/FR/NR/ad/37/ee/15611821/1507-1/tsp20251101083011/Dr-Stone-Tome-26.jpg' width='150'>",
-		"Title": "Dr. Stone T 26",
-		"ISBN": "",
-		"Genre": "Manga",
-		"Sub-genre": "Shonen",
-		"Author": "Inagaki / Boichi",
-		"Format": "Pocket",
-		"Saga": "Dr. Stone"
-	},
-	{
-		"Photo": "<img src='' width='150'>",
-		"Title": "",
-		"ISBN": "",
-		"Genre": "",
-		"Sub-genre": "",
-		"Author": "",
-		"Format": "",
-		"Saga": ""
-	}
+  {
+    "Photo": "<img src='https://m.media-amazon.com/images/I/91DR-rYsJ5L.jpg' width='150'>",
+    "Title": "Dr. Stone T 07",
+    "ISBN": "978-2-344-03631-0",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Inagaki / Boichi",
+    "Format": "Pocket",
+    "Saga": "Dr. Stone"
+  },
+  {
+    "Photo": "<img src='https://static.fnac-static.com/multimedia/PE/Images/FR/NR/20/fd/dd/14548256/1507-1/tsp20250901075253/Soichi.jpg' width='150'>",
+    "Title": "Soïchi",
+    "ISBN": "978-2-38281-146-7",
+    "Genre": "Manga",
+    "Sub-genre": "Seinen",
+    "Author": "Junji Ito",
+    "Format": "Full-Size",
+    "Saga": ""
+  },
+  {
+    "Photo": "<img src='https://m.media-amazon.com/images/I/711hUvzvB7L._AC_UF1000,1000_QL80_.jpg' width='150'>",
+    "Title": "House of Leaves (english ver)",
+    "ISBN": "978-0375703768",
+    "Genre": "Roman",
+    "Sub-genre": "Thriller",
+    "Author": "Mark Z. Danielewski",
+    "Format": "Full-Size",
+    "Saga": ""
+  },
+  {
+    "Photo": "<img src='https://m.media-amazon.com/images/I/81i4h9uNnuL.jpg' width='150'>",
+    "Title": "Killing Joke",
+    "ISBN": "978-2-3657-7347-8",
+    "Genre": "Comics",
+    "Sub-genre": "DC",
+    "Author": "Alan Moore - Brian Bolland",
+    "Format": "Full-Size",
+    "Saga": "Batman"
+  },
+  {
+    "Photo": "<img src='https://m.media-amazon.com/images/I/810t+ikp6wL._AC_UF1000,1000_QL80_.jpg' width='150'>",
+    "Title": "Deadpool Massacre Deadpool",
+    "ISBN": "978-2-8094-5331-7",
+    "Genre": "Comics",
+    "Sub-genre": "Marvel",
+    "Author": "Culenn Bunn - Salva Espin",
+    "Format": "Full-Size",
+    "Saga": "Deadpool"
+  },
+  {
+    "Photo": "<img src='https://products-images.di-static.com/image/stuart-codling-little-book-of-lamborghini/9782809920574-475x500-1.webp' width='150'>",
+    "Title": "Little Book of Lamborghini",
+    "ISBN": "978-2-8099-2057-4",
+    "Genre": "Doc",
+    "Sub-genre": "Car",
+    "Author": "Stuart Codling",
+    "Format": "Pocket",
+    "Saga": "Little Book of"
+  },
+  {
+    "Photo": "<img src='https://images.epagine.fr/754/9782364807754_1_75.jpg' width='150'>",
+    "Title": "Les Simspon Horror Show T01",
+    "ISBN": "9782364807754",
+    "Genre": "BD",
+    "Sub-genre": "Simpson",
+    "Author": "Various",
+    "Format": "Full-Size",
+    "Saga": "Simpson Horror Show"
+  },
+  {
+    "Photo": "<img src='https://m.media-amazon.com/images/I/819PtFaYzaL.jpg' width='150'>",
+    "Title": "The Jojolands T01",
+    "ISBN": "978-2-413-08421-1",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Hirohiko Akari",
+    "Format": "Pocket",
+    "Saga": "JJBA"
+  },
+  {
+    "Photo": "<img src='https://m.media-amazon.com/images/I/91thFF83Y1L.jpg' width='150'>",
+    "Title": "The Jojolands T02",
+    "ISBN": "978-2-413-08530-0",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Hirohiko Araki",
+    "Format": "Pocket",
+    "Saga": "JJBA"
+  },
+  {
+    "Photo": "<img src='https://m.media-amazon.com/images/I/810eFj0IgoL.jpg' width='150'>",
+    "Title": "The Jojolands T03",
+    "ISBN": "978-2-413-08531-7",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Hirohiko Araki",
+    "Format": "Pocket",
+    "Saga": "JJBA"
+  },
+  {
+    "Photo": "<img src='https://m.media-amazon.com/images/I/91xXIE228JL.jpg' width='150'>",
+    "Title": "The Jojolands T04",
+    "ISBN": "978-2-413-08810-3",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Hirohiko Araki",
+    "Format": "Pocket",
+    "Saga": "JJBA"
+  },
+  {
+    "Photo": "<img src='https://static.fnac-static.com/multimedia/PE/Images/FR/NR/25/61/1c/18637093/1507-1/tsp20250620092236/The-Jojolands-T05.jpg' width='150'>",
+    "Title": "The Jojolands T05",
+    "ISBN": "978-2-413-08915-5",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Hirohiko Araki",
+    "Format": "Pocket",
+    "Saga": "JJBA"
+  },
+  {
+    "Photo": "<img src='https://m.media-amazon.com/images/I/71cy6uG52xL._AC_UF1000,1000_QL80_.jpg' width='150'>",
+    "Title": "Death Note - Black Edition T01",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Seinen",
+    "Author": "Ohba - Obata",
+    "Format": "Full-Size",
+    "Saga": "Death Note"
+  },
+  {
+    "Photo": "<img src='https://cdn.cultura.com/cdn-cgi/image/width=830/media/pim/TITELIVE/30_9782505009061_1_75.jpg' width='150'>",
+    "Title": "Death Note - Black Edition T02",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Seinen",
+    "Author": "Ohba - Obata",
+    "Format": "Full-Size",
+    "Saga": "Death Note"
+  },
+  {
+    "Photo": "<img src='https://m.media-amazon.com/images/I/51Y2uWvMB-L._AC_UF1000,1000_QL80_.jpg' width='150'>",
+    "Title": "Death Note - Black Edition T03",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Seinen",
+    "Author": "Ohba - Obata",
+    "Format": "Full-Size",
+    "Saga": "Death Note"
+  },
+  {
+    "Photo": "<img src='https://m.media-amazon.com/images/I/81O8gD-RkcL.jpg' width='150'>",
+    "Title": "Death Note - Black Edition T04",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Seinen",
+    "Author": "Ohba - Obata",
+    "Format": "Full-Size",
+    "Saga": "Death Note"
+  },
+  {
+    "Photo": "<img src='https://m.media-amazon.com/images/I/71suL4tsWDL._AC_UF1000,1000_QL80_.jpg' width='150'>",
+    "Title": "Death Note - Black Edition T05",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Seinen",
+    "Author": "Ohba - Obata",
+    "Format": "Full-Size",
+    "Saga": "Death Note"
+  },
+  {
+    "Photo": "<img src='https://bdi.dlpdomain.com/album/9782505010951/couv/M266x333/death-note-black-edition-t6.jpg' width='150'>",
+    "Title": "Death Note - Black Edition T06",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Seinen",
+    "Author": "Ohba - Obata",
+    "Format": "Full-Size",
+    "Saga": "Death Note"
+  },
+  {
+    "Photo": "<img src='https://m.media-amazon.com/images/I/81yvVHfAgJL.jpg' width='150'>",
+    "Title": "Death Note - Short Stories",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Seinen",
+    "Author": "Ohba - Obata",
+    "Format": "Pocket",
+    "Saga": "Death Note"
+  },
+  {
+    "Photo": "<img src='https://bdi.dlpdomain.com/album/9782505004523-couv-M480x676.jpg' width='150'>",
+    "Title": "Death Note T13",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Seinen",
+    "Author": "Ohba - Obata",
+    "Format": "Pocket",
+    "Saga": "Death Note"
+  },
+  {
+    "Photo": "<img src='https://m.media-amazon.com/images/I/81Njj-EDROL.jpg' width='150'>",
+    "Title": "Phantom Blood T01",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Hirohiko Araki",
+    "Format": "Pocket",
+    "Saga": "JJBA"
+  },
+  {
+    "Photo": "<img src='https://static.fnac-static.com/multimedia/Images/FR/NR/d2/cf/5a/5951442/1507-1/tsp20230720104201/Jojo-s-Phantom-Blood-T02.jpg' width='150'>",
+    "Title": "Phantom Blood T02",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Horihiko Araki",
+    "Format": "Pocket",
+    "Saga": "JJBA"
+  },
+  {
+    "Photo": "<img src='https://m.media-amazon.com/images/I/91rN7KUWulL._AC_UF1000,1000_QL80_.jpg' width='150'>",
+    "Title": "Phantom Blood T03",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Hirohiko Araki",
+    "Format": "Pocket",
+    "Saga": "JJBA"
+  },
+  {
+    "Photo": "<img src='https://m.media-amazon.com/images/I/81om67PCHZL.jpg' width='150'>",
+    "Title": "Deadpool Samurai",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Kasama - Uesugi",
+    "Format": "Pocket",
+    "Saga": "Deadpool"
+  },
+  {
+    "Photo": "<img src='https://m.media-amazon.com/images/I/71280feJbdL._AC_UF1000,1000_QL80_.jpg' width='150'>",
+    "Title": "Dr. Stone T 01",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Inagaki / Boichi",
+    "Format": "Pocket",
+    "Saga": "Dr. Stone"
+  },
+  {
+    "Photo": "<img src='https://m.media-amazon.com/images/I/91N8XRozPRL.jpg' width='150'>",
+    "Title": "Dr. Stone T 02",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Inagaki / Boichi",
+    "Format": "Pocket",
+    "Saga": "Dr. Stone"
+  },
+  {
+    "Photo": "<img src='https://m.media-amazon.com/images/I/916TSoZZYPL.jpg' width='150'>",
+    "Title": "Dr. Stone T 03",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Inagaki / Boichi",
+    "Format": "Pocket",
+    "Saga": "Dr. Stone"
+  },
+  {
+    "Photo": "<img src='https://m.media-amazon.com/images/I/91FVu6WJz7L._UF1000,1000_QL80_.jpg' width='150'>",
+    "Title": "Dr. Stone T 04",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Inagaki / Boichi",
+    "Format": "Pocket",
+    "Saga": "Dr. Stone"
+  },
+  {
+    "Photo": "<img src='https://m.media-amazon.com/images/I/71InyYDdOlL._AC_UF1000,1000_QL80_.jpg' width='150'>",
+    "Title": "Dr. Stone T 05",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Inagaki / Boichi",
+    "Format": "Pocket",
+    "Saga": "Dr. Stone"
+  },
+  {
+    "Photo": "<img src='https://m.media-amazon.com/images/I/91qVxXVVaEL._AC_UF1000,1000_QL80_.jpg' width='150'>",
+    "Title": "Dr. Stone T 06",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Inagaki / Boichi",
+    "Format": "Pocket",
+    "Saga": "Dr. Stone"
+  },
+  {
+    "Photo": "<img src='https://m.media-amazon.com/images/I/71JRtBZaEKL._AC_UF1000,1000_QL80_.jpg' width='150'>",
+    "Title": "Dr. Stone T 08",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Inagaki / Boichi",
+    "Format": "Pocket",
+    "Saga": "Dr. Stone"
+  },
+  {
+    "Photo": "<img src='https://m.media-amazon.com/images/I/91aHBymTnXL._UF1000,1000_QL80_.jpg' width='150'>",
+    "Title": "Dr. Stone T 09",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Inagaki / Boichi",
+    "Format": "Pocket",
+    "Saga": "Dr. Stone"
+  },
+  {
+    "Photo": "<img src='https://m.media-amazon.com/images/I/91YVf55ZSnL.jpg' width='150'>",
+    "Title": "Dr. Stone T 10",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Inagaki / Boichi",
+    "Format": "Pocket",
+    "Saga": "Dr. Stone"
+  },
+  {
+    "Photo": "<img src='https://m.media-amazon.com/images/I/717Xz+NCGmL._AC_UF1000,1000_QL80_.jpg' width='150'>",
+    "Title": "Dr. Stone T 11",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Inagaki / Boichi",
+    "Format": "Pocket",
+    "Saga": "Dr. Stone"
+  },
+  {
+    "Photo": "<img src='https://m.media-amazon.com/images/I/91eou6cTO5L.jpg' width='150'>",
+    "Title": "Dr. Stone T 12",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Inagaki / Boichi",
+    "Format": "Pocket",
+    "Saga": "Dr. Stone"
+  },
+  {
+    "Photo": "<img src='https://m.media-amazon.com/images/I/81bx7MFwtiL._AC_UF894,1000_QL80_.jpg' width='150'>",
+    "Title": "Dr. Stone T 13",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Inagaki / Boichi",
+    "Format": "Pocket",
+    "Saga": "Dr. Stone"
+  },
+  {
+    "Photo": "<img src='https://m.media-amazon.com/images/I/816Ma-bVcXL._AC_UF1000,1000_QL80_.jpg' width='150'>",
+    "Title": "Dr. Stone T 14",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Inagaki / Boichi",
+    "Format": "Pocket",
+    "Saga": "Dr. Stone"
+  },
+  {
+    "Photo": "<img src='https://m.media-amazon.com/images/I/81ChKQqFtGS.jpg' width='150'>",
+    "Title": "Dr. Stone T 15",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Inagaki / Boichi",
+    "Format": "Pocket",
+    "Saga": "Dr. Stone"
+  },
+  {
+    "Photo": "<img src='https://m.media-amazon.com/images/I/81HrdY3LZjL.jpg' width='150'>",
+    "Title": "Dr. Stone T 16",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Inagaki / Boichi",
+    "Format": "Pocket",
+    "Saga": "Dr. Stone"
+  },
+  {
+    "Photo": "<img src='https://m.media-amazon.com/images/I/91vPI6+BlXL.jpg' width='150'>",
+    "Title": "Dr. Stone T 17",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Inagaki / Boichi",
+    "Format": "Pocket",
+    "Saga": "Dr. Stone"
+  },
+  {
+    "Photo": "<img src='https://m.media-amazon.com/images/I/81J5H-0DBXS.jpg' width='150'>",
+    "Title": "Dr. Stone T 18",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Inagaki / Boichi",
+    "Format": "Pocket",
+    "Saga": "Dr. Stone"
+  },
+  {
+    "Photo": "<img src='https://m.media-amazon.com/images/I/71Vl6+Li3VL._AC_UF1000,1000_QL80_.jpg' width='150'>",
+    "Title": "Dr. Stone T 19",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Inagaki / Boichi",
+    "Format": "Pocket",
+    "Saga": "Dr. Stone"
+  },
+  {
+    "Photo": "<img src='https://m.media-amazon.com/images/I/81cktGsW1+L._UF1000,1000_QL80_.jpg' width='150'>",
+    "Title": "Dr. Stone T 20",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Inagaki / Boichi",
+    "Format": "Pocket",
+    "Saga": "Dr. Stone"
+  },
+  {
+    "Photo": "<img src='https://m.media-amazon.com/images/I/81Yo7RBx1bL._UF1000,1000_QL80_.jpg' width='150'>",
+    "Title": "Dr. Stone T 21",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Inagaki / Boichi",
+    "Format": "Pocket",
+    "Saga": "Dr. Stone"
+  },
+  {
+    "Photo": "<img src='https://m.media-amazon.com/images/I/81c7UVdZe-L.jpg' width='150'>",
+    "Title": "Dr. Stone T 22",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Inagaki / Boichi",
+    "Format": "Pocket",
+    "Saga": "Dr. Stone"
+  },
+  {
+    "Photo": "<img src='https://m.media-amazon.com/images/I/71FFQuNaAwL._AC_UF1000,1000_QL80_.jpg' width='150'>",
+    "Title": "Dr. Stone T 23",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Inagaki / Boichi",
+    "Format": "Pocket",
+    "Saga": "Dr. Stone"
+  },
+  {
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKn73WNv5uAEPP64MvOmAsYFqFejJ91BJNRw&s' width='150'>",
+    "Title": "Dr. Stone T 24",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Inagaki / Boichi",
+    "Format": "Pocket",
+    "Saga": "Dr. Stone"
+  },
+  {
+    "Photo": "<img src='https://static.fnac-static.com/multimedia/PE/Images/FR/NR/4d/14/e9/15275085/1507-1/tsp20251101081431/Dr-Stone-Tome-25.jpg' width='150'>",
+    "Title": "Dr. Stone T 25",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Inagaki / Boichi",
+    "Format": "Pocket",
+    "Saga": "Dr. Stone"
+  },
+  {
+    "Photo": "<img src='https://static.fnac-static.com/multimedia/PE/Images/FR/NR/ad/37/ee/15611821/1507-1/tsp20251101083011/Dr-Stone-Tome-26.jpg' width='150'>",
+    "Title": "Dr. Stone T 26",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Inagaki / Boichi",
+    "Format": "Pocket",
+    "Saga": "Dr. Stone"
+  },
+  {
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdQ4lPQb532nX3yL_nsp1Pzpo1IO2E_WZUw989e-NfUg&s=10' width='150'>",
+    "Title": "The Jojolands T06",
+    "ISBN": "9782413089162",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Hirohiko Araki",
+    "Format": "Pocket",
+    "Saga": "JJBA"
+  }
 ]
