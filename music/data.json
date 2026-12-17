@@ -1,193 +1,182 @@
 [
-	{
-		"Photo": "<img src='' width='150'>",
-		"Artist": "",
-		"Title": "",
-		"Date": "",
-		"Type": "",
-		"Style": "",
-		"Cover": ""
-	},
-	{
-		"Photo": "<img src=\"https://i.discogs.com/UUnChYsluThIYmuGbpqRN4Uq0hV2nAHFcuUG9UOCkE0/rs:fit/g:sm/q:90/h:583/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1ODIz/NjAyLTE2NzQyMDMy/NjItMTEwNi5qcGVn.jpeg\" width=\"150\">",
-		"Artist": "Nirvana",
-		"Title": "Nevermind",
-		"Date": "1991",
-		"Type": "Album",
-		"Style": "Rock",
-		"Cover": "Hard"
-	},
-	{
-		"Photo": "<img src=\"https://i.discogs.com/ZNHCc_2QjdbFftseh84ploWB6C0dx2YMnkVmcszXCYA/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwODM0/Ni0xMTkxMDMyMjU0/LmpwZWc.jpeg\" width=\"150\">",
-		"Artist": "System Of A Down",
-		"Title": "Toxicity",
-		"Date": "2001",
-		"Type": "Album",
-		"Style": "Metal",
-		"Cover": "Hard"
-	},
-	{
-		"Photo": "<img src=\"https://i.discogs.com/EWxPXODE0YtZwHUWpjy581jXpFnssiv-1Ei6q1FXL-U/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0NTQ4/MC0xNTc1MzI5OTk0/LTQyNDEuanBlZw.jpeg\" width=\"150\">",
-		"Artist": "Slipknot",
-		"Title": "Slipknot",
-		"Date": "1999",
-		"Type": "Album",
-		"Style": "Metal",
-		"Cover": "Hard"
-	},
-	{
-		"Photo": "<img src='https://i.discogs.com/n9BtVuF-dJtmghgg5MhBtN_nME-Wqb4SboSfeBxnWVE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTMz/NTM4LTE0OTIyMDQ5/NjMtMzE5Ni5qcGVn.jpeg' width='150'>",
-		"Artist": "Kendrick Lamar",
-		"Title": "DAMN.",
-		"Date": "2017",
-		"Type": "Album",
-		"Style": "Hip-Hop",
-		"Cover": "Hard"
-	},
-	{
-		"Photo": "<img src='https://i.discogs.com/Q--XaOKRjL3jRDVYNAfRCh_VQjiDc-NAaNm2cEmQl7A/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3OTAy/NS0xMzg0OTY0ODU2/LTM3NzIuanBlZw.jpeg' width='150'>",
-		"Artist": "Deftones",
-		"Title": "Around the fur",
-		"Date": "1997",
-		"Type": "Album",
-		"Style": "Metal",
-		"Cover": "Hard"
-	},
-	{
-		"Photo":"<img src='https://i.discogs.com/Za3tLn3OKkor1P1QYomKADXinr41wCBaxJZcGaLZhPY/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODM2/OS0xNjUwODE4MzMw/LTg1OTkuanBlZw.jpeg' width='150'>",
-		"Artist": "2Pac",
-		"Title": "All eyes on me",
-		"Date": "1996",
-		"Type": "Album",
-		"Style": "Hip-Hop",
-		"Cover": "Hard"
-	},
-	{
-		"Photo": "<img src='https://i.discogs.com/bfqbh8OgQQ4lL7qvDPosi3cpOMvuqu3YaPDtAFIv8KU/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2OTY5/MDE0LTE2MTA4ODIx/ODQtOTczNi5qcGVn.jpeg' width='150'>",
-		"Artist": "Eminem",
-		"Title": "The Eminem Show",
-		"Date": "2002",
-		"Type": "Album",
-		"Style": "Hip-Hop",
-		"Cover": "Hard"
-	},
-	{
-		"Photo": "<img src='https://i.discogs.com/SlusK0BeTdYwT5Ch9HGzAiYJN-U-X_iDjXPQFQZINJ4/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDMz/NjAtMTUzMDM1Mjky/OC0zODIxLmpwZWc.jpeg' width='150'>",
-		"Artist": "La Clinique",
-		"Title": "Tout saigne",
-		"Date": "2000",
-		"Type": "Album",
-		"Style": "Rap Fr",
-		"Cover": "Hard"
-	},
-	{
-		"Photo": "<img src='https://i.discogs.com/5QAVftummBBalg5HlIDLz0RKI4VJ5aYPzIWtBEsPp8c/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3MDM2/OC0xNjI0NDA1NjMz/LTE1NzEuanBlZw.jpeg' width='150'>",
-		"Artist": "Various",
-		"Title": "Taxi - B.O. du film",
-		"Date": "1998",
-		"Type": "Album",
-		"Style": "Rap Fr",
-		"Cover": "Hard"
-	},
-	{
-		"Photo": "<img src='https://i.discogs.com/MMb--WEph2Syd9zriAiXTPEKgxmvLCVWfThWYNLXaNQ/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4Njcy/Ny0xNDkwOTAyNjQ0/LTY1OTIuanBlZw.jpeg' width='150'>",
-		"Artist": "Various",
-		"Title": "Taxi 2 - One Shot",
-		"Date": "2000",
-		"Type": "Album",
-		"Style": "Rap Fr",
-		"Cover": "Hard"
-	},
-	{
-		"Photo": "<img src='https://i.discogs.com/L4qg0QmgWAZIsU5NIY-F6ekFB93ZwYDTBCB-t8RDdT0/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2MzI5/NS0xNDg1OTQ3ODg0/LTM4MzAuanBlZw.jpeg' width='150'>",
-		"Artist": "Doc Gyneco",
-		"Title": "Première consultation",
-		"Date": "1996",
-		"Type": "Album",
-		"Style": "Rap Fr",
-		"Cover": "Hard"
-	},
-	{
-		"Photo": "<img src='https://i.discogs.com/ijIUNhH--0OKzKuKv-aLpgFkb7lr6OQVb5FcAF_aW0U/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTk3/OS0xNDkxNzAwMzQ3/LTcyNjMuanBlZw.jpeg' width='150'>",
-		"Artist": "Nirvana",
-		"Title": "In Utero - 30th anniversary edition",
-		"Date": "2023",
-		"Type": "Album",
-		"Style": "Rock",
-		"Cover": "Semi-Soft"
-	},
-	{
-		"Photo": "<img src='https://i.discogs.com/mL1wMu44WVR1JTFlOwS6Mh1E8NC66XSCr0WVg5SfGUw/rs:fit/g:sm/q:90/h:539/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NTY0/MjQ4LTE2NjM1OTc4/MzMtNjAxNi5qcGVn.jpeg' width='150'>",
-		"Artist": "Stupeflip",
-		"Title": "Stup Forever",
-		"Date": "2022",
-		"Type": "Album",
-		"Style": "Alt",
-		"Cover": "Semi-Soft"
-	},
-	{
-		"Photo": "<img src='https://i.discogs.com/0m9adSJO-pWPRlWpwczRCUJfTokcREPbsmZMprEs1-o/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyNTIx/MTEtMTY5NzM4MTkw/MS0yMjg3LmpwZWc.jpeg' width='150'>",
-		"Artist": "Tame Impala",
-		"Title": "Currents",
-		"Date": "2015",
-		"Type": "Album",
-		"Style": "Alt",
-		"Cover": "Semi-Soft"
-	},
-	{
-		"Photo": "<img src='https://i.discogs.com/nC1TBvSS_ZiDfTdV3tKjHrGoZMZ-rSHiY2Lp9n03u4A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwOTYy/NzEwLTE3MTgzOTM4/OTEtNTM0Ny5qcGVn.jpeg' width='150'>",
-		"Artist": "$uicideboy$",
-		"Title": "New World Depression",
-		"Date": "",
-		"Type": "Album",
-		"Style": "Hip-Hop",
-		"Cover": "Soft"
-	},
-	{
-		"Photo": "<img src='https://i.discogs.com/znYFEH11OW98_F65ykdN0ezCLychYCQ_xEZbYhaZnE8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0Njk5/MjcyLTE3NTQwMjQy/NjMtNzU5NC5qcGVn.jpeg' width='150'>",
-		"Artist": "$uicideboy$",
-		"Title": "Thy Kingdom Come",
-		"Date": "2025",
-		"Type": "Album",
-		"Style": "Hip-Hop",
-		"Cover": "Soft"
-	},
-	{
-		"Photo": "<img src='https://i.discogs.com/rGdN4lyUNP4kYVgRR1wfKOQq_pWoOy7P4uxx-wujLlU/rs:fit/g:sm/q:90/h:506/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1Mzc5/NDUtMTQyMzQyMDAy/Ny0zNTQ3LmpwZWc.jpeg' width='150'>",
-		"Artist": "Limp Bizkit",
-		"Title": "Take a look around",
-		"Date": "2000",
-		"Type": "Single",
-		"Style": "Alt",
-		"Cover": "Soft"
-	},
-	{
-		"Photo": "<img src='https://i.discogs.com/p7w7EBSfUqISfDHDJVmeXW_J18i6Pp3Qn7M5-elrJCw/rs:fit/g:sm/q:90/h:160/w:160/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4OTkx/NTEtMTQwNTc4MDI5/NS03MjcwLmpwZWc.jpeg' width='150'>",
-		"Artist": "Pause",
-		"Title": "Pause",
-		"Date": "2006",
-		"Type": "Album",
-		"Style": "Alt",
-		"Cover": "Soft"
-	},
-	{
-		"Photo": "<img src='https://i.discogs.com/QaghLrqN4g2dgVN2octY0QQg4QC-37D7Ci2j0MO71X4/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2NTM0/MC0xNTEwNzUzODQ4/LTUwOTkuanBlZw.jpeg' width='150'>",
-		"Artist": "Various",
-		"Title": "Hostile Hip-Hop",
-		"Date": "1996",
-		"Type": "Album",
-		"Style": "Rap Fr",
-		"Cover": "Hard"
-	},
-	{
-		"Photo": "<img src='' width='150'>",
-		"Artist": "",
-		"Title": "",
-		"Date": "",
-		"Type": "",
-		"Style": "",
-		"Cover": ""
-	}
-
-
+  {
+    "Photo": "<img src=\"https://i.discogs.com/UUnChYsluThIYmuGbpqRN4Uq0hV2nAHFcuUG9UOCkE0/rs:fit/g:sm/q:90/h:583/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1ODIz/NjAyLTE2NzQyMDMy/NjItMTEwNi5qcGVn.jpeg\" width=\"150\">",
+    "Artist": "Nirvana",
+    "Title": "Nevermind",
+    "Date": "1991",
+    "Type": "Album",
+    "Style": "Rock",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src=\"https://i.discogs.com/ZNHCc_2QjdbFftseh84ploWB6C0dx2YMnkVmcszXCYA/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwODM0/Ni0xMTkxMDMyMjU0/LmpwZWc.jpeg\" width=\"150\">",
+    "Artist": "System Of A Down",
+    "Title": "Toxicity",
+    "Date": "2001",
+    "Type": "Album",
+    "Style": "Metal",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src=\"https://i.discogs.com/EWxPXODE0YtZwHUWpjy581jXpFnssiv-1Ei6q1FXL-U/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0NTQ4/MC0xNTc1MzI5OTk0/LTQyNDEuanBlZw.jpeg\" width=\"150\">",
+    "Artist": "Slipknot",
+    "Title": "Slipknot",
+    "Date": "1999",
+    "Type": "Album",
+    "Style": "Metal",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src='https://i.discogs.com/n9BtVuF-dJtmghgg5MhBtN_nME-Wqb4SboSfeBxnWVE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTMz/NTM4LTE0OTIyMDQ5/NjMtMzE5Ni5qcGVn.jpeg' width='150'>",
+    "Artist": "Kendrick Lamar",
+    "Title": "DAMN.",
+    "Date": "2017",
+    "Type": "Album",
+    "Style": "Hip-Hop",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src='https://i.discogs.com/Q--XaOKRjL3jRDVYNAfRCh_VQjiDc-NAaNm2cEmQl7A/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3OTAy/NS0xMzg0OTY0ODU2/LTM3NzIuanBlZw.jpeg' width='150'>",
+    "Artist": "Deftones",
+    "Title": "Around the fur",
+    "Date": "1997",
+    "Type": "Album",
+    "Style": "Metal",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src='https://i.discogs.com/Za3tLn3OKkor1P1QYomKADXinr41wCBaxJZcGaLZhPY/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODM2/OS0xNjUwODE4MzMw/LTg1OTkuanBlZw.jpeg' width='150'>",
+    "Artist": "2Pac",
+    "Title": "All eyes on me",
+    "Date": "1996",
+    "Type": "Album",
+    "Style": "Hip-Hop",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src='https://i.discogs.com/bfqbh8OgQQ4lL7qvDPosi3cpOMvuqu3YaPDtAFIv8KU/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2OTY5/MDE0LTE2MTA4ODIx/ODQtOTczNi5qcGVn.jpeg' width='150'>",
+    "Artist": "Eminem",
+    "Title": "The Eminem Show",
+    "Date": "2002",
+    "Type": "Album",
+    "Style": "Hip-Hop",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src='https://i.discogs.com/SlusK0BeTdYwT5Ch9HGzAiYJN-U-X_iDjXPQFQZINJ4/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDMz/NjAtMTUzMDM1Mjky/OC0zODIxLmpwZWc.jpeg' width='150'>",
+    "Artist": "La Clinique",
+    "Title": "Tout saigne",
+    "Date": "2000",
+    "Type": "Album",
+    "Style": "Rap Fr",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src='https://i.discogs.com/5QAVftummBBalg5HlIDLz0RKI4VJ5aYPzIWtBEsPp8c/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3MDM2/OC0xNjI0NDA1NjMz/LTE1NzEuanBlZw.jpeg' width='150'>",
+    "Artist": "Various",
+    "Title": "Taxi - B.O. du film",
+    "Date": "1998",
+    "Type": "Album",
+    "Style": "Rap Fr",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src='https://i.discogs.com/MMb--WEph2Syd9zriAiXTPEKgxmvLCVWfThWYNLXaNQ/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4Njcy/Ny0xNDkwOTAyNjQ0/LTY1OTIuanBlZw.jpeg' width='150'>",
+    "Artist": "Various",
+    "Title": "Taxi 2 - One Shot",
+    "Date": "2000",
+    "Type": "Album",
+    "Style": "Rap Fr",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src='https://i.discogs.com/L4qg0QmgWAZIsU5NIY-F6ekFB93ZwYDTBCB-t8RDdT0/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2MzI5/NS0xNDg1OTQ3ODg0/LTM4MzAuanBlZw.jpeg' width='150'>",
+    "Artist": "Doc Gyneco",
+    "Title": "Première consultation",
+    "Date": "1996",
+    "Type": "Album",
+    "Style": "Rap Fr",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src='https://i.discogs.com/ijIUNhH--0OKzKuKv-aLpgFkb7lr6OQVb5FcAF_aW0U/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTk3/OS0xNDkxNzAwMzQ3/LTcyNjMuanBlZw.jpeg' width='150'>",
+    "Artist": "Nirvana",
+    "Title": "In Utero - 30th anniversary edition",
+    "Date": "2023",
+    "Type": "Album",
+    "Style": "Rock",
+    "Cover": "Semi-Soft"
+  },
+  {
+    "Photo": "<img src='https://i.discogs.com/mL1wMu44WVR1JTFlOwS6Mh1E8NC66XSCr0WVg5SfGUw/rs:fit/g:sm/q:90/h:539/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NTY0/MjQ4LTE2NjM1OTc4/MzMtNjAxNi5qcGVn.jpeg' width='150'>",
+    "Artist": "Stupeflip",
+    "Title": "Stup Forever",
+    "Date": "2022",
+    "Type": "Album",
+    "Style": "Alt",
+    "Cover": "Semi-Soft"
+  },
+  {
+    "Photo": "<img src='https://i.discogs.com/0m9adSJO-pWPRlWpwczRCUJfTokcREPbsmZMprEs1-o/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyNTIx/MTEtMTY5NzM4MTkw/MS0yMjg3LmpwZWc.jpeg' width='150'>",
+    "Artist": "Tame Impala",
+    "Title": "Currents",
+    "Date": "2015",
+    "Type": "Album",
+    "Style": "Alt",
+    "Cover": "Semi-Soft"
+  },
+  {
+    "Photo": "<img src='https://i.discogs.com/nC1TBvSS_ZiDfTdV3tKjHrGoZMZ-rSHiY2Lp9n03u4A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwOTYy/NzEwLTE3MTgzOTM4/OTEtNTM0Ny5qcGVn.jpeg' width='150'>",
+    "Artist": "$uicideboy$",
+    "Title": "New World Depression",
+    "Date": "",
+    "Type": "Album",
+    "Style": "Hip-Hop",
+    "Cover": "Soft"
+  },
+  {
+    "Photo": "<img src='https://i.discogs.com/znYFEH11OW98_F65ykdN0ezCLychYCQ_xEZbYhaZnE8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0Njk5/MjcyLTE3NTQwMjQy/NjMtNzU5NC5qcGVn.jpeg' width='150'>",
+    "Artist": "$uicideboy$",
+    "Title": "Thy Kingdom Come",
+    "Date": "2025",
+    "Type": "Album",
+    "Style": "Hip-Hop",
+    "Cover": "Soft"
+  },
+  {
+    "Photo": "<img src='https://i.discogs.com/rGdN4lyUNP4kYVgRR1wfKOQq_pWoOy7P4uxx-wujLlU/rs:fit/g:sm/q:90/h:506/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1Mzc5/NDUtMTQyMzQyMDAy/Ny0zNTQ3LmpwZWc.jpeg' width='150'>",
+    "Artist": "Limp Bizkit",
+    "Title": "Take a look around",
+    "Date": "2000",
+    "Type": "Single",
+    "Style": "Alt",
+    "Cover": "Soft"
+  },
+  {
+    "Photo": "<img src='https://i.discogs.com/p7w7EBSfUqISfDHDJVmeXW_J18i6Pp3Qn7M5-elrJCw/rs:fit/g:sm/q:90/h:160/w:160/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4OTkx/NTEtMTQwNTc4MDI5/NS03MjcwLmpwZWc.jpeg' width='150'>",
+    "Artist": "Pause",
+    "Title": "Pause",
+    "Date": "2006",
+    "Type": "Album",
+    "Style": "Alt",
+    "Cover": "Soft"
+  },
+  {
+    "Photo": "<img src='https://i.discogs.com/QaghLrqN4g2dgVN2octY0QQg4QC-37D7Ci2j0MO71X4/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2NTM0/MC0xNTEwNzUzODQ4/LTUwOTkuanBlZw.jpeg' width='150'>",
+    "Artist": "Various",
+    "Title": "Hostile Hip-Hop",
+    "Date": "1996",
+    "Type": "Album",
+    "Style": "Rap Fr",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src='https://dn710001.ca.archive.org/0/items/mbid-88e95ea5-b609-4f8b-b0cb-69896eef2f47/mbid-88e95ea5-b609-4f8b-b0cb-69896eef2f47-43406101614_thumb500.jpg' width='150'>",
+    "Artist": "Alpha Wann",
+    "Title": "Une main lave l'autre",
+    "Date": "2018",
+    "Type": "Album",
+    "Style": "Rap Fr",
+    "Cover": "Hard"
+  }
 ]
