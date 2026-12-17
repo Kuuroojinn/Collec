@@ -57,3 +57,60 @@ tr:hover td {
 td img {
   border-radius: 6px;
 }
+/* 3. Transformation des tableaux Markdown (Accueil et Consoles) en cartes modernes */
+.markdown-body table {
+  width: 100%;
+  border-collapse: separate !important;
+  border-spacing: 1rem !important;
+  background-color: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.markdown-body table th {
+  background-color: #181825 !important;
+  color: #89b4fa !important;
+  border: 1px solid #313244 !important;
+  border-radius: 10px;
+  padding: 0.8rem !important;
+  text-align: center !important;
+  font-size: 1.05rem;
+}
+
+.markdown-body table td {
+  background-color: #1e1e2e !important;
+  color: #cdd6f4 !important;
+  border: 1px solid #313244 !important;
+  border-radius: 12px;
+  padding: 1.2rem !important;
+  text-align: center !important;
+  vertical-align: middle !important;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.markdown-body table td:hover {
+  transform: translateY(-4px);
+  border-color: #89b4fa !important;
+  background-color: #252538 !important;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.35);
+}
+
+/* Harmonisation des images dans ces tableaux */
+.markdown-body table img {
+  background-color: transparent !important;
+  border-radius: 8px;
+  max-height: 150px;
+  object-fit: contain;
+  margin: 0 auto;
+}
+
+/* 4. Style de l'encadré [!NOTE] sur la page d'accueil */
+.markdown-body blockquote {
+  background-color: #1e1e2e !important;
+  border-left: 4px solid #89b4fa !important;
+  color: #a6adc8 !important;
+  padding: 1rem 1.2rem !important;
+  border-radius: 0 8px 8px 0;
+  margin: 1.5rem 0;
+}
