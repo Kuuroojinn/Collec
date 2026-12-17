@@ -111,7 +111,7 @@ a:hover {
 }
 
 /* Transformation des tableaux en fiches compactes sur smartphone */
-@media (max-width: 768px) {
+@media (max-width: 950px) and (pointer: coarse), (max-width: 768px) {
   .container {
     max-width: 95%;
     margin: 15px auto;
@@ -122,7 +122,7 @@ a:hover {
     display: block;
   }
 
-  /* On masque la ligne d'en-tête classique */
+  /* Masque la ligne d'en-tête classique */
   thead tr, table tr:first-child:has(th) {
     display: none;
   }
@@ -137,23 +137,46 @@ a:hover {
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.25);
   }
 
+  /* Masque automatiquement les champs vides (ex: Date d'achat non renseignée) */
+  td.empty-cell {
+    display: none !important;
+  }
+
   td {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
     background-color: transparent !important;
     border: none !important;
     border-bottom: 1px solid #313244 !important;
-    padding: 0.45rem 0.2rem !important;
-    text-align: left !important;
+    padding: 0.5rem 0.2rem !important;
+    text-align: right !important;
     font-size: 0.95rem;
+  }
+
+  /* Affiche le libellé de la colonne à gauche */
+  td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: #a6adc8;
+    text-align: left;
+    flex-shrink: 0;
   }
 
   td:last-child {
     border-bottom: none !important;
   }
 
-  /* La première cellule (Photo) est centrée en haut de la fiche */
+  /* La première cellule (Photo) reste centrée sans libellé */
   td:first-child {
+    display: block;
     text-align: center !important;
     padding-bottom: 0.8rem !important;
+  }
+
+  td:first-child::before {
+    display: none;
   }
 
   td:first-child img {
@@ -161,10 +184,18 @@ a:hover {
     max-width: 130px;
   }
 
-  /* La deuxième cellule (Titre ou Artiste) est mise en valeur */
+  /* La deuxième cellule (Titre ou Artiste) est mise en valeur en pleine largeur */
   td:nth-child(2) {
+    display: block;
+    text-align: center !important;
     font-weight: bold;
-    font-size: 1.1rem;
+    font-size: 1.15rem;
     color: #89b4fa !important;
+    padding-bottom: 0.7rem !important;
+  }
+
+  td:nth-child(2)::before {
+    display: none;
   }
 }
+
