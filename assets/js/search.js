@@ -1,10 +1,11 @@
-// Force l'adaptation mobile réelle sur toutes les pages de listing
+// Force l'adaptation mobile (viewport) si la balise est absente du HTML
 if (!document.querySelector('meta[name="viewport"]')) {
   const meta = document.createElement("meta");
   meta.name = "viewport";
   meta.content = "width=device-width, initial-scale=1.0";
   document.head.appendChild(meta);
 }
+
 document.addEventListener("DOMContentLoaded", function () {
   const tableContainer = document.getElementById("table-container");
   const backBtn = document.querySelector(".back");
@@ -21,7 +22,6 @@ document.addEventListener("DOMContentLoaded", function () {
     flex-wrap: wrap;
   `;
 
-  // Si le bouton Go back existe, on l'intègre à gauche de cette barre
   if (backBtn) {
     backBtn.style.margin = "0";
     backBtn.style.flexShrink = "0";
@@ -31,7 +31,6 @@ document.addEventListener("DOMContentLoaded", function () {
     tableContainer.parentNode.insertBefore(topBar, tableContainer);
   }
 
-  // Champ de recherche au centre
   const searchInput = document.createElement("input");
   searchInput.type = "text";
   searchInput.placeholder = "🔎 Rechercher un titre, artiste, auteur, code, état...";
@@ -51,7 +50,6 @@ document.addEventListener("DOMContentLoaded", function () {
   searchInput.addEventListener("focus", () => (searchInput.style.borderColor = "#89b4fa"));
   searchInput.addEventListener("blur", () => (searchInput.style.borderColor = "#45475a"));
 
-  // Badge compteur à droite
   const counterBadge = document.createElement("span");
   counterBadge.style.cssText = `
     background-color: #313244;
@@ -67,7 +65,31 @@ document.addEventListener("DOMContentLoaded", function () {
   topBar.appendChild(searchInput);
   topBar.appendChild(counterBadge);
 
-  // 2. Fonction de filtrage en temps réel
+  // 2. Ajout des libellés de colonnes et détection des cellules vides pour le mode mobile
+  function prepareMobileCards(table) {
+    const headers = Array.from(table.querySelectorAll("th")).map((th) => th.innerText.trim());
+    const rows = Array.from(table.querySelectorAll("tr")).filter((r) => r.querySelector("td"));
+
+    rows.forEach((row) => {
+      const cells = row.querySelectorAll("td");
+      cells.forEach((td, index) => {
+        // Associe le nom de la colonne (ex: "Platform", "State", "ISBN")
+        if (headers[index]) {
+          td.setAttribute("data-label", headers[index]);
+        }
+        // Marque la cellule comme vide si elle n'a ni texte ni image valide
+        const hasText = td.innerText.trim() !== "";
+        const img = td.querySelector("img");
+        const hasValidImg = img && img.getAttribute("src") && img.getAttribute("src").trim() !== "";
+
+        if (!hasText && !hasValidImg) {
+          td.classList.add("empty-cell");
+        }
+      });
+    });
+  }
+
+  // 3. Fonction de filtrage en temps réel
   function filterTable() {
     const table = tableContainer.querySelector("table");
     if (!table) return;
@@ -91,10 +113,11 @@ document.addEventListener("DOMContentLoaded", function () {
 
   searchInput.addEventListener("input", filterTable);
 
-  // 3. Observe l'arrivée des données JSON pour initialiser le compteur
+  // 4. Observe l'arrivée des données JSON
   const observer = new MutationObserver(() => {
     const table = tableContainer.querySelector("table");
     if (table) {
+      prepareMobileCards(table);
       filterTable();
       observer.disconnect();
     }
