@@ -1,3 +1,10 @@
+// Force l'adaptation mobile réelle sur toutes les pages de listing
+if (!document.querySelector('meta[name="viewport"]')) {
+  const meta = document.createElement("meta");
+  meta.name = "viewport";
+  meta.content = "width=device-width, initial-scale=1.0";
+  document.head.appendChild(meta);
+}
 document.addEventListener("DOMContentLoaded", function () {
   const tableContainer = document.getElementById("table-container");
   const backBtn = document.querySelector(".back");
