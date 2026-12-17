@@ -1,0 +1,89 @@
+/* Thème global pour les pages de listes dynamiques */
+body {
+  background-color: #11111b;
+  color: #cdd6f4;
+  font-family: system-ui, -apple-system, sans-serif;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+/* Titres et bouton de retour */
+h1 {
+  color: #89b4fa;
+  border-bottom: 1px solid #313244;
+  padding-bottom: 0.6rem;
+  margin-bottom: 1.5rem;
+}
+
+a {
+  display: inline-block;
+  color: #cdd6f4;
+  background-color: #313244;
+  padding: 0.45rem 1rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 500;
+  margin-bottom: 1.5rem;
+  transition: background 0.2s, color 0.2s;
+}
+
+a:hover {
+  background-color: #89b4fa;
+  color: #11111b;
+}
+
+/* Tableau généré par votre JavaScript */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #1e1e2e;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #313244;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+th {
+  background-color: #181825;
+  color: #a6e3a1;
+  text-align: left;
+  padding: 0.9rem 1rem;
+  border-bottom: 2px solid #313244;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #313244;
+  vertical-align: middle;
+}
+
+tr:hover td {
+  background-color: #26263a;
+}
+
+/* Mise en valeur des pochettes et jaquettes */
+td img {
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+  transition: transform 0.2s ease;
+  display: block;
+}
+
+td img:hover {
+  transform: scale(1.08);
+}
+
+/* Adaptation mobile (défilement horizontal propre sur petit écran) */
+@media (max-width: 768px) {
+  body {
+    padding: 1rem;
+  }
+  table {
+    display: block;
+    overflow-x: auto;
+  }
+}
