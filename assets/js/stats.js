@@ -3,12 +3,12 @@ document.addEventListener("DOMContentLoaded", async function () {
   if (!container) return;
 
   const sources = [
-    { key: "games", label: "🎮 Jeux Vidéo", url: "/Collec/games/data.json", groupKey: "Platform", color: "#89b4fa" },
-    { key: "books", label: "📚 Livres", url: "/Collec/books/data.json", groupKey: "Genre", color: "#f9e2af" },
-    { key: "music", label: "💿 Musique", url: "/Collec/music/data.json", groupKey: "Style", color: "#a6e3a1" }
+    { key: "games", label: "🎮 Video Games", url: "/Collec/games/data.json", groupKey: "Platform", color: "#89b4fa" },
+    { key: "books", label: "📚 Books", url: "/Collec/books/data.json", groupKey: "Genre", color: "#f9e2af" },
+    { key: "music", label: "💿 Albums", url: "/Collec/music/data.json", groupKey: "Style", color: "#a6e3a1" }
   ];
 
-  container.innerHTML = `<p style="color: #a6adc8; text-align: center;">Chargement des statistiques...</p>`;
+  container.innerHTML = `<p style="color: #a6adc8; text-align: center;">Loading stats...</p>`;
 
   try {
     const results = await Promise.all(
@@ -39,7 +39,7 @@ document.addEventListener("DOMContentLoaded", async function () {
     let html = `
       <div style="text-align: center; margin-bottom: 1.5rem;">
         <span style="background: #181825; border: 1px solid #313244; padding: 0.6rem 1.2rem; border-radius: 20px; font-size: 1.1rem; color: #cdd6f4;">
-          📦 Total de la collection : <strong style="color: #cba6f7;">${grandTotal} articles</strong>
+          📦 Total number : <strong style="color: #cba6f7;">${grandTotal} articles</strong>
         </span>
       </div>
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.2rem;">
