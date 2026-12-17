@@ -110,11 +110,61 @@ a:hover {
   color: #11111b;
 }
 
-/* Adaptation mobile */
+/* Transformation des tableaux en fiches compactes sur smartphone */
 @media (max-width: 768px) {
   .container {
     max-width: 95%;
     margin: 15px auto;
     padding: 15px;
+  }
+
+  table, thead, tbody, th, td, tr {
+    display: block;
+  }
+
+  /* On masque la ligne d'en-tête classique */
+  thead tr, table tr:first-child:has(th) {
+    display: none;
+  }
+
+  /* Chaque ligne devient une carte individuelle */
+  tr {
+    background-color: #181825 !important;
+    border: 1px solid #45475a;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+    padding: 0.8rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.25);
+  }
+
+  td {
+    background-color: transparent !important;
+    border: none !important;
+    border-bottom: 1px solid #313244 !important;
+    padding: 0.45rem 0.2rem !important;
+    text-align: left !important;
+    font-size: 0.95rem;
+  }
+
+  td:last-child {
+    border-bottom: none !important;
+  }
+
+  /* La première cellule (Photo) est centrée en haut de la fiche */
+  td:first-child {
+    text-align: center !important;
+    padding-bottom: 0.8rem !important;
+  }
+
+  td:first-child img {
+    margin: 0 auto;
+    max-width: 130px;
+  }
+
+  /* La deuxième cellule (Titre ou Artiste) est mise en valeur */
+  td:nth-child(2) {
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: #89b4fa !important;
   }
 }
