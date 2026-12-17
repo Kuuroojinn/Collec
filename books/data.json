@@ -500,7 +500,7 @@
     "Saga": "JJBA"
   },
   {
-    "Photo": "<img src='https://cdn.cultura.com/media/pim/TITELIVE/24_9782756061825_1_75.jpg' width='150'>",
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRt1JAtvzoKAEgKrc_P8dLvz1fbBsDbsr76AVPxtnt7gLyrzufGyAQW0KmG&s=10' width='150'>",
     "Title": "Phantom Blood T04",
     "ISBN": "",
     "Genre": "Manga",
@@ -518,5 +518,215 @@
     "Author": "Hirohiko Araki",
     "Format": "Pocket",
     "Saga": "JJBA"
+  },
+  {
+    "Photo": "<img src='https://static.fnac-static.com/multimedia/PE/Images/FR/NR/83/92/3f/4166275/1507-1/tsp20260603081913/Jojo-s-Steel-Ball-Run-T01.jpg' width='150'>",
+    "Title": "Steel Ball Run T01",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Hirohiko Araki",
+    "Format": "Pocket",
+    "Saga": "JJBA"
+  },
+  {
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYafgWSnQv42fXthZFkuT-PDI5OasVn42Nei3Zk8NQdA&s=10' width='150'>",
+    "Title": "Le Deserteur",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Seinen",
+    "Author": "Junji Ito",
+    "Format": "Full-Size",
+    "Saga": ""
+  },
+  {
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9dyP5Q5QOfpY6WT7WOFkM1vUIGK72U793dSKQlf_jHQ&s=10' width='150'>",
+    "Title": "Tombes",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Seinen",
+    "Author": "Junji Ito",
+    "Format": "Full-Size",
+    "Saga": ""
+  },
+  {
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTs6Xqzdy0qwAMe-eNJpfr2RL0QHcjWbQO7Wv-358d4Q&s=10' width='150'>",
+    "Title": "Frankenstein",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Seinen",
+    "Author": "Junji Ito",
+    "Format": "Full-Size",
+    "Saga": ""
+  },
+  {
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-Hp_vhxp6ae6-mP2hrT9Me9PzfBO0lvQR6ReMuyCs5A&s=10' width='150'>",
+    "Title": "Les Chefs d'Oeuvres T01",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Seinen",
+    "Author": "Junji Ito",
+    "Format": "Full-Size",
+    "Saga": ""
+  },
+  {
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZvHOhxsJI6m66YkTMkkBjilvtWyqmLMyTVNwO3p7imw&s=10' width='150'>",
+    "Title": "Les Chefs d'Oeuvres T02",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Seinen",
+    "Author": "Junji Ito",
+    "Format": "Full-Size",
+    "Saga": ""
+  },
+  {
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTaaHi9dNjuzHfZDEeFZHd9XIBeS-NiRobyOH1rW2iJw&s=10' width='150'>",
+    "Title": "Tomie",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Seinen",
+    "Author": "Junji Ito",
+    "Format": "Full-Size",
+    "Saga": ""
+  },
+  {
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwSM7fXkCAVxWmJSTQyVmCxd1TAKblCSjYHU9k-DCyhA&s=10' width='150'>",
+    "Title": "Spirale",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Seinen",
+    "Author": "Junji Ito",
+    "Format": "Full-Size",
+    "Saga": ""
+  },
+  {
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGA5lkGioPhUzBazCg3sWVSNiG_5_wAV12TTBpUUS96Q&s=10' width='150'>",
+    "Title": "Remina",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Seinen",
+    "Author": "Junji Ito",
+    "Format": "Full-Size",
+    "Saga": ""
+  },
+  {
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQp8xd6JImoSuIkEEAN8dPqAPW3mRRll_nnXfxHiS97rQ&s=10' width='150'>",
+    "Title": "Le journal des chats",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Seinen",
+    "Author": "Junji Ito",
+    "Format": "Full-Size",
+    "Saga": ""
+  },
+  {
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRs_OSybVShAHllHQDo8RrKBVwunR_3Voy4JnJhVOPfBg&s=10' width='150'>",
+    "Title": "Black Paradox",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Seinen",
+    "Author": "Junji Ito",
+    "Format": "Full-Size",
+    "Saga": ""
+  },
+  {
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFJOqmy_cF76IdR5DqfHJpCAnPcsaced_SSY06jMrySg&s' width='150'>",
+    "Title": "L'école décomposée",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Seinen",
+    "Author": "Junji Ito",
+    "Format": "Full-Size",
+    "Saga": ""
+  },
+  {
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZA9FCcyBGt06P7eapKTXJEuBYDm5PtEF4xlOLF-O6eg&s' width='150'>",
+    "Title": "The Last of Us",
+    "ISBN": "",
+    "Genre": "Doc",
+    "Sub-genre": "",
+    "Author": "",
+    "Format": "Full-Size",
+    "Saga": "Jeu vidéo de légende"
+  },
+  {
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmnC8ZHu_ajmG5UzF4g4KrEUASvY4w4uTcmtv9sZpsBg&s=10' width='150'>",
+    "Title": "Final Fantasy",
+    "ISBN": "",
+    "Genre": "Doc",
+    "Sub-genre": "",
+    "Author": "",
+    "Format": "Full-Size",
+    "Saga": "Jeu vidéo de légende"
+  },
+  {
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-8GLfQxuk-7CLFO8ERtZt2hjl9F9uU5h4N_8Opzm65Q&s' width='150'>",
+    "Title": "The Elder Scrolls",
+    "ISBN": "",
+    "Genre": "Doc",
+    "Sub-genre": "",
+    "Author": "",
+    "Format": "Full-Size",
+    "Saga": "Jeu vidéo de légende"
+  },
+  {
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0tfn9dL6C7AbZg82oG7fN2p3f2sYK4FwaN42pGbhLuA&s=10' width='150'>",
+    "Title": "Super Mario",
+    "ISBN": "",
+    "Genre": "Doc",
+    "Sub-genre": "",
+    "Author": "",
+    "Format": "Full-Size",
+    "Saga": "Jeu vidéo de légende"
+  },
+  {
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0cKSIorCx2bAYTdH8fniRCmSNCgC0yJb4X-EGLNNsTw&s' width='150'>",
+    "Title": "Assassin's Creed",
+    "ISBN": "",
+    "Genre": "Doc",
+    "Sub-genre": "",
+    "Author": "",
+    "Format": "Full-Size",
+    "Saga": "Jeu vidéo de légende"
+  },
+  {
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRio3rgNS_XgrJ6ndxjJe0MUNmR-aMFErzD-tFNOGg0KA&s=10' width='150'>",
+    "Title": "Absolute Batman T01",
+    "ISBN": "",
+    "Genre": "Comics",
+    "Sub-genre": "DC",
+    "Author": "",
+    "Format": "Full-Size",
+    "Saga": "Batman"
+  },
+  {
+    "Photo": "<img src='https://static.fnac-static.com/multimedia/PE/Images/FR/NR/6c/d6/37/20436588/1507-1/tsp20261029080743/L-Empire.jpg' width='150'>",
+    "Title": "L'empire",
+    "ISBN": "",
+    "Genre": "Doc",
+    "Sub-genre": "Music",
+    "Author": "Simon Piel",
+    "Format": "Full-Size",
+    "Saga": ""
+  },
+  {
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfLZu1fWvXcmxA6lLm2Na2BTAx4iir7BisehozctQvQg&s=10' width='150'>",
+    "Title": "L'encyclopédie Wankul T01",
+    "ISBN": "",
+    "Genre": "Doc",
+    "Sub-genre": "",
+    "Author": "Wankil",
+    "Format": "Full-Size",
+    "Saga": ""
+  },
+  {
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAcIrQKTCwTS8qdQ6jp8-FHvrjYDP_JIwetzeXF818ww&s=10' width='150'>",
+    "Title": "Les Simspon Horror Show T02",
+    "ISBN": "",
+    "Genre": "BD",
+    "Sub-genre": "Simpson",
+    "Author": "Various",
+    "Format": "Full-Size",
+    "Saga": "Simpson Horror Show"
   }
 ]
