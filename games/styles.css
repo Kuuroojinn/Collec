@@ -1,24 +1,32 @@
 /* General page styling */
 body {
-  font-family: 'Arial', sans-serif;
-  background-color: #f4f4f9;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  background-color: #11111b;
+  color: #cdd6f4;
   margin: 0;
   padding: 0;
+  line-height: 1.5;
 }
+
 .container {
-  max-width: 80%;
+  max-width: 85%;
   margin: 30px auto;
-  padding: 20px;
-  background-color: #fff;
-  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
-  border-radius: 8px;
+  padding: 25px;
+  background-color: #1e1e2e;
+  border: 1px solid #313244;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  border-radius: 12px;
 }
+
 h1 {
   text-align: center;
-  color: #333;
+  color: #89b4fa;
   font-size: 2rem;
   margin-bottom: 20px;
+  border-bottom: 1px solid #313244;
+  padding-bottom: 12px;
 }
+
 /* Table styling */
 table {
   width: 100%;
@@ -26,44 +34,82 @@ table {
   margin-top: 20px;
   border-radius: 8px;
   overflow: hidden;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border: 1px solid #313244;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
 }
+
 th, td {
   padding: 12px;
   text-align: left;
+  vertical-align: middle;
 }
+
 th {
-  background-color: #5c6bc0;
-  color: #fff;
+  background-color: #181825;
+  color: #a6e3a1;
   font-weight: bold;
-  letter-spacing: 1px;
+  letter-spacing: 0.5px;
+  border-bottom: 2px solid #313244;
 }
+
 td {
-  background-color: #f9f9f9;
-  border-bottom: 1px solid #ddd;
+  background-color: #1e1e2e;
+  color: #cdd6f4;
+  border-bottom: 1px solid #313244;
 }
-tr:hover {
-  background-color: #f1f1f1;
-}
+
 tr:nth-child(even) td {
-  background-color: #f3f3f3;
+  background-color: #232336;
 }
+
+tr:hover td {
+  background-color: #2a2a42;
+}
+
+/* Images des jaquettes et pochettes */
+td img {
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.4);
+  display: block;
+}
+
 /* Optional: Styling for the table container */
 #table-container {
   margin-top: 20px;
+  overflow-x: auto; /* Permet le défilement fluide sur mobile */
 }
+
 a {
-	text-decoration: none;
-	display: inline-block;
-	padding: 8px 16px;
+  text-decoration: none;
+  display: inline-block;
+  padding: 8px 16px;
+  color: #89b4fa;
+  transition: background-color 0.2s, color 0.2s;
 }
+
 a:hover {
-	background-color: white;
-	color: #5cb6c0;
+  background-color: #313244;
+  color: #cdd6f4;
+  border-radius: 8px;
 }
 
 .back {
-	background-color: #5c6bc0;
-	color: white;
-	border-radius: 8px;
+  background-color: #313244;
+  color: #cdd6f4;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+.back:hover {
+  background-color: #89b4fa;
+  color: #11111b;
+}
+
+/* Adaptation mobile */
+@media (max-width: 768px) {
+  .container {
+    max-width: 95%;
+    margin: 15px auto;
+    padding: 15px;
+  }
 }
