@@ -33,7 +33,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
   const searchInput = document.createElement("input");
   searchInput.type = "text";
-  searchInput.placeholder = "🔎 Rechercher un titre, artiste, auteur, code, état...";
+  searchInput.placeholder = "🔎 Search for a title, an artist...";
   searchInput.style.cssText = `
     flex: 1;
     min-width: 220px;
