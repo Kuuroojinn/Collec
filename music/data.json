@@ -178,5 +178,68 @@
     "Type": "Album",
     "Style": "Rap Fr",
     "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src='https://static.fnac-static.com/multimedia/Images/FR/NR/fe/99/2e/19831294/1540-1/tsp20260129160914/Thy-Will-Be-Done.jpg' width='150'>",
+    "Artist": "$uicideboy$",
+    "Title": "Thy WIll Be Done",
+    "Date": "2025",
+    "Type": "Album",
+    "Style": "Hip-Hop",
+    "Cover": "Soft"
+  },
+  {
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxyrzGN-l6Fn8U3GqGcGBG-FexisT2UeV0fgrNBvhfM19DlI-VwwoQCi8&s=10' width='150'>",
+    "Artist": "La Clinique",
+    "Title": "La Playa",
+    "Date": "1999",
+    "Type": "Single",
+    "Style": "Rap Fr",
+    "Cover": "Soft"
+  },
+  {
+    "Photo": "<img src='https://m.media-amazon.com/images/I/51I2Qj35TpL._UF894,1000_QL80_.jpg' width='150'>",
+    "Artist": "Eminem",
+    "Title": "My name is",
+    "Date": "1999",
+    "Type": "Single",
+    "Style": "Hip-Hop",
+    "Cover": "Soft"
+  },
+  {
+    "Photo": "<img src='https://img.leboncoin.fr/api/v1/lbcpb1/images/d6/7a/27/d67a272ad0281f778b633195e596e3a5c7194ea1.jpg?rule=ad-image' width='150'>",
+    "Artist": "Alphonse Brown",
+    "Title": "Le Frunkp",
+    "Date": "2003",
+    "Type": "Single",
+    "Style": "Other",
+    "Cover": "Soft"
+  },
+  {
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTp1mC-SAVrRgg38e_3WSiG1dT0y4bsvNlmSi7Glu1JSs8oPZVIdwRJjO0&s=10' width='150'>",
+    "Artist": "Noir Désir",
+    "Title": "Veuillez rendre l'ame (à qui elle appartient)",
+    "Date": "1989",
+    "Type": "Album",
+    "Style": "Rock",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src='https://dn710708.ca.archive.org/0/items/mbid-151e5b18-075f-4597-b382-059a2333573e/mbid-151e5b18-075f-4597-b382-059a2333573e-1157142295_thumb500.jpg' width='150'>",
+    "Artist": "Pierpoljak",
+    "Title": "Kingston Karma",
+    "Date": "1998",
+    "Type": "Album",
+    "Style": "Reggae",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src='https://dn710109.ca.archive.org/0/items/mbid-3df03311-b0dc-4b99-895b-24db8b1b2c9c/mbid-3df03311-b0dc-4b99-895b-24db8b1b2c9c-26100238340_thumb500.jpg' width='150'>",
+    "Artist": "Manu Chao",
+    "Title": "Clandestino",
+    "Date": "1998",
+    "Type": "Album",
+    "Style": "Reggae",
+    "Cover": "Hard"
   }
 ]
