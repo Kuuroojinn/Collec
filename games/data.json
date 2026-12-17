@@ -1386,12 +1386,12 @@
     "Description": "Edition Steelbook"
   },
   {
-    "Photo": "<img src='https://media.rawg.io/media/games/ed6/ed613937e113a4d43fa0db771e527a2f.jpg' width='150'>",
+    "Photo": "<img src='https://alldigitales.com/wp-content/uploads/2026/01/1685468519-metal-gear-solid-delta-snake-eater-0-2-5.jpg' width='150'>",
     "Title": "Resident Evil 9: Requiem",
     "Platform": "Xbox Series",
     "Code": "209901",
     "PEGI": "18",
-    "State": "Complete",
+    "State": "",
     "Date of Purchase": "2026-07-04",
     "Metacritic Score": "93",
     "Description": ""
@@ -1405,6 +1405,17 @@
     "State": "CIB",
     "Date of Purchase": "",
     "Metacritic Score": "75",
+    "Description": ""
+  },
+  {
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRN3Bz7p4paUnR4gH_nkBM6P3H8RXoNAa9AMPDHQZKdgVxJn-UzY8rXERXV&s=10' width='150'>",
+    "Title": "Pokémon Diamond",
+    "Platform": "NDS",
+    "Code": "NTR-ADAF-FRA",
+    "PEGI": "3",
+    "State": "CIB",
+    "Date of Purchase": "",
+    "Metacritic Score": "85",
     "Description": ""
   }
 ]
