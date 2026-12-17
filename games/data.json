@@ -1395,5 +1395,16 @@
     "Date of Purchase": "2026-07-04",
     "Metacritic Score": "93",
     "Description": ""
+  },
+  {
+    "Photo": "<img src='https://media.rawg.io/media/games/e98/e989eb7026737bbb7bd386c1d16a5735.jpg' width='150'>",
+    "Title": "Gran Turismo Sport",
+    "Platform": "PS4",
+    "Code": "CUSA-02168",
+    "PEGI": "3",
+    "State": "CIB",
+    "Date of Purchase": "",
+    "Metacritic Score": "75",
+    "Description": ""
   }
 ]
