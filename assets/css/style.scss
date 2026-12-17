@@ -24,82 +24,46 @@ a {
   color: #89b4fa;
 }
 
-/* 3. Harmonisation des tableaux (Jeux, Livres, Musique) */
+/* 3. Harmonisation des tableaux (Accueil, Consoles, Jeux, Livres, Musique) */
 table {
   display: table !important;
   width: 100% !important;
-  border-collapse: collapse;
-  background-color: #1e1e2e;
+  border-collapse: collapse !important;
+  background-color: #1e1e2e !important;
   border-radius: 8px;
   overflow: hidden;
   border: 1px solid #313244 !important;
 }
 
+tr {
+  background-color: #1e1e2e !important;
+}
+
 th {
-  background-color: #313244 !important;
-  color: #cdd6f4 !important;
+  background-color: #181825 !important;
+  color: #89b4fa !important;
   border: 1px solid #45475a !important;
   padding: 12px !important;
+  text-align: center !important;
 }
 
 td {
   background-color: #1e1e2e !important;
   color: #cdd6f4 !important;
   border: 1px solid #313244 !important;
-  padding: 10px !important;
-  vertical-align: middle;
+  padding: 12px !important;
+  text-align: center !important;
+  vertical-align: middle !important;
+  transition: background-color 0.2s ease;
 }
 
-tr:hover td {
+tr:hover td, td:hover {
   background-color: #252538 !important;
 }
 
 td img {
+  background-color: transparent !important;
   border-radius: 6px;
-}
-/* 3. Transformation des tableaux Markdown (Accueil et Consoles) en cartes modernes */
-.markdown-body table {
-  width: 100%;
-  border-collapse: separate !important;
-  border-spacing: 1rem !important;
-  background-color: transparent !important;
-  border: none !important;
-  box-shadow: none !important;
-}
-
-.markdown-body table th {
-  background-color: #181825 !important;
-  color: #89b4fa !important;
-  border: 1px solid #313244 !important;
-  border-radius: 10px;
-  padding: 0.8rem !important;
-  text-align: center !important;
-  font-size: 1.05rem;
-}
-
-.markdown-body table td {
-  background-color: #1e1e2e !important;
-  color: #cdd6f4 !important;
-  border: 1px solid #313244 !important;
-  border-radius: 12px;
-  padding: 1.2rem !important;
-  text-align: center !important;
-  vertical-align: middle !important;
-  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-}
-
-.markdown-body table td:hover {
-  transform: translateY(-4px);
-  border-color: #89b4fa !important;
-  background-color: #252538 !important;
-  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.35);
-}
-
-/* Harmonisation des images dans ces tableaux */
-.markdown-body table img {
-  background-color: transparent !important;
-  border-radius: 8px;
   max-height: 150px;
   object-fit: contain;
   margin: 0 auto;
