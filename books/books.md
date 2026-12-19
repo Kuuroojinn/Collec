@@ -103,7 +103,7 @@
 
   <!-- Carte All -->
   <div class="book-card">
-    <span class="book icon">📖</span>
+    <span class="book-icon">📖</span>
     <a href="all/all.html">All</a>
   </div>
 
