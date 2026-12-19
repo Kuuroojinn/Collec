@@ -1978,5 +1978,325 @@
     "Author": "Yuki Tabata",
     "Format": "Pocket",
     "Saga": "Black Clover"
+  },
+  {
+    "Photo": "<img src='https://i.ebayimg.com/images/g/r7AAAOSwDGFkSFmm/s-l400.jpg' width='150'>",
+    "Title": "Nova N°203",
+    "ISBN": "",
+    "Genre": "Comics",
+    "Sub-genre": "Marvel",
+    "Author": "",
+    "Format": "Pocket",
+    "Saga": "Nova"
+  },
+  {
+    "Photo": "<img src='https://www.bedetheque.com/media/Couvertures/strange292bis_10052002.jpg' width='150'>",
+    "Title": "Strange N°282 Bis",
+    "ISBN": "",
+    "Genre": "Comics",
+    "Sub-genre": "Marvel",
+    "Author": "",
+    "Format": "Pocket",
+    "Saga": "Strange"
+  },
+  {
+    "Photo": "<img src='https://www.bdfugue.com/media/catalog/product/cache/072aec3fcd47dee2d0b978892a40d848/b/d/bdg-13438_1_75.jpg' width='150'>",
+    "Title": "Strange N°265 Bis",
+    "ISBN": "",
+    "Genre": "Comics",
+    "Sub-genre": "Marvel",
+    "Author": "",
+    "Format": "Pocket",
+    "Saga": "Strange"
+  },
+  {
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQuf7DrDY0gT0Qm5SXKK_MtA5xZiod1P8NarHppDUbLRE6XP1PH4BXr_8g&s=10' width='150'>",
+    "Title": "Avengers N°8",
+    "ISBN": "",
+    "Genre": "Comics",
+    "Sub-genre": "Marvel",
+    "Author": "",
+    "Format": "Pocket",
+    "Saga": "Avengers"
+  },
+  {
+    "Photo": "<img src='https://www.bedetheque.com/media/Couvertures/Couv_236987.jpg' width='150'>",
+    "Title": "Avengers N°20 - Dans la breche",
+    "ISBN": "",
+    "Genre": "Comics",
+    "Sub-genre": "Marvel",
+    "Author": "",
+    "Format": "Pocket",
+    "Saga": "Avengers"
+  },
+  {
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROab87UojSLeAd4dAAF9HnTWNGm222oUjra-btTlA0Yzbf1TGyOqCKkOMp&s=10' width='150'>",
+    "Title": "Spider-Man N°15b - Revirement spectaculaire",
+    "ISBN": "",
+    "Genre": "Comics",
+    "Sub-genre": "Marvel",
+    "Author": "",
+    "Format": "Pocket",
+    "Saga": "Spider-Man"
+  },
+  {
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiSpf6UxzHYi3LdJFegHHKAqnCcN9WtfPDLwm8EXBNPzHfysGpzM1SmCU&s=10' width='150'>",
+    "Title": "Uncanny Avenger N°4 - Au coeur d'Attilan",
+    "ISBN": "",
+    "Genre": "Comics",
+    "Sub-genre": "Marvel",
+    "Author": "",
+    "Format": "Pocket",
+    "Saga": "Uncanny Avengers"
+  },
+  {
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSXLeLoboaXVlWUsAaC4LGI7hCqorZwUP6Zz_ztK0JXYiMY47UgogSyeK1&s=10' width='150'>",
+    "Title": "Avengers Universe N°16 - Une bombe pour l'humanité",
+    "ISBN": "",
+    "Genre": "Comics",
+    "Sub-genre": "Marvel",
+    "Author": "",
+    "Format": "Pocket",
+    "Saga": "Avengers Universe"
+  },
+  {
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQI27l_Z-m0jY9L0Xr-Go64v9HAAdhxR4yLAHDUAbKzaA&s' width='150'>",
+    "Title": "Avengers Universe N°15 - Agent du T.E.M.P.S.",
+    "ISBN": "",
+    "Genre": "Comics",
+    "Sub-genre": "Marvel",
+    "Author": "",
+    "Format": "Pocket",
+    "Saga": "Avengers Universe"
+  },
+  {
+    "Photo": "<img src='https://static.fnac-static.com/multimedia/PE/Images/FR/NR/8b/45/71/7423371/1507-1/tsp20260505083304/Levius-Tome-1.jpg' width='150'>",
+    "Title": "Levius T01",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Haruhisa Nakata",
+    "Format": "Pocket",
+    "Saga": "Levius"
+  },
+  {
+    "Photo": "<img src='https://static.fnac-static.com/multimedia/PE/Images/FR/NR/89/cf/4a/4902793/1507-1/tsp20241008075121/L-Attaque-des-Titans-T01.jpg' width='150'>",
+    "Title": "L'attaque des Titans T01",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Hajime Isayama",
+    "Format": "Pocket",
+    "Saga": "L'attaque des Titans"
+  },
+  {
+    "Photo": "<img src='https://static.fnac-static.com/multimedia/PE/Images/FR/NR/8b/cf/4a/4902795/1507-1/tsp20250120072905/L-Attaque-des-Titans-T02.jpg' width='150'>",
+    "Title": "L'attaque des Titans T02",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Hajime Isayama",
+    "Format": "Pocket",
+    "Saga": "L'attaque des Titans"
+  },
+  {
+    "Photo": "<img src='https://static.fnac-static.com/multimedia/PE/Images/FR/NR/e8/cc/4f/5229800/1507-1/tsp20241008075343/L-Attaque-des-Titans-T03.jpg' width='150'>",
+    "Title": "L'attaque des Titans T03",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Hajime Isayama",
+    "Format": "Pocket",
+    "Saga": "L'attaque des Titans"
+  },
+  {
+    "Photo": "<img src='https://static.fnac-static.com/multimedia/PE/Images/FR/NR/61/29/51/5319009/1507-1/tsp20241008093432/L-Attaque-des-Titans-T04.jpg' width='150'>",
+    "Title": "L'attaque des Titans T04",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Hajime Isayama",
+    "Format": "Pocket",
+    "Saga": "L'attaque des Titans"
+  },
+  {
+    "Photo": "<img src='https://static.fnac-static.com/multimedia/PE/Images/FR/NR/ff/40/53/5456127/1507-1/tsp20241008093912/L-Attaque-des-Titans-T05.jpg' width='150'>",
+    "Title": "L'attaque des Titans T05",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Hajime Isayama",
+    "Format": "Pocket",
+    "Saga": "L'attaque des Titans"
+  },
+  {
+    "Photo": "<img src='https://m.media-amazon.com/images/I/91UDgncBkcL._AC_UF1000,1000_QL80_.jpg' width='150'>",
+    "Title": "L'attaque des Titans T06",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Hajime Isayama",
+    "Format": "Pocket",
+    "Saga": "L'attaque des Titans"
+  },
+  {
+    "Photo": "<img src='https://static.fnac-static.com/multimedia/PE/Images/FR/NR/ad/b4/57/5747885/1507-1/tsp20261105075504/L-Attaque-des-Titans-T07.jpg' width='150'>",
+    "Title": "L'attaque des Titans T07",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Hajime Isayama",
+    "Format": "Pocket",
+    "Saga": "L'attaque des Titans"
+  },
+  {
+    "Photo": "<img src='https://cdn.cultura.com/media/pim/TITELIVE/70_9782811616076_1_75.jpg' width='150'>",
+    "Title": "L'attaque des Titans - Before the fall T01",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "",
+    "Format": "Pocket",
+    "Saga": "L'attaque des Titans"
+  },
+  {
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9gHIGyqTQeLqdFke5cAdavxk0Fv0nvBVD1k2PFv-HIvJpQ6CzVFkf1D66&s=10' width='150'>",
+    "Title": "L'attaque des Titans - Before the fall T02",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "",
+    "Format": "Pocket",
+    "Saga": "L'attaque des Titans"
+  },
+  {
+    "Photo": "<img src='https://cdn.cultura.com/media/pim/TITELIVE/2_9782811638771_1_75.jpg' width='150'>",
+    "Title": "L'atelier des Sorciers T01",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Seinen",
+    "Author": "Kamome Shirahama",
+    "Format": "Pocket",
+    "Saga": "L'atelier des Sorciers"
+  },
+  {
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaZvffqSAUak_cVQl6W1TAonQJikdQFvnkzahjfd-ARA&s' width='150'>",
+    "Title": "L'atelier des Sorciers T02",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Seinen",
+    "Author": "Kamome Shirahama",
+    "Format": "Pocket",
+    "Saga": "L'atelier des Sorciers"
+  },
+  {
+    "Photo": "<img src='https://static.fnac-static.com/multimedia/PE/Images/FR/NR/a8/dd/03/253352/1507-1/tsp20240601075712/Dragon-Ball-sens-francais-Tome-01.jpg' width='150'>",
+    "Title": "Dragon Ball T01",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Toriyama",
+    "Format": "Pocket",
+    "Saga": "Dragon Ball"
+  },
+  {
+    "Photo": "<img src='https://static.fnac-static.com/multimedia/PE/Images/FR/NR/a5/dd/03/253349/1540-1/tsp20240601075712/Dragon-Ball-sens-francais-Tome-02.jpg' width='150'>",
+    "Title": "Dragon Ball T02",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Toriyama",
+    "Format": "Pocket",
+    "Saga": "Dragon Ball"
+  },
+  {
+    "Photo": "<img src='https://m.media-amazon.com/images/I/61DU5XATgLL._AC_UF1000,1000_QL80_.jpg' width='150'>",
+    "Title": "Dragon Ball T03",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Toriyama",
+    "Format": "Pocket",
+    "Saga": "Dragon Ball"
+  },
+  {
+    "Photo": "<img src='https://static.fnac-static.com/multimedia/PE/Images/FR/NR/77/52/00/21111/1507-1/tsp20240601075712/Dragon-Ball-sens-francais-Tome-04.jpg' width='150'>",
+    "Title": "Dragon Ball T04",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Toriyama",
+    "Format": "Pocket",
+    "Saga": "Dragon Ball"
+  },
+  {
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjQYpFR-MsESUBvMSW1pf85UN6ywN14Dgz9yzZbgG8kNYlA7IA90aWb3s&s=10' width='150'>",
+    "Title": "Dragon Ball T05",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Toriyama",
+    "Format": "Pocket",
+    "Saga": "Dragon Ball"
+  },
+  {
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQA8tigGy-GC_9gwBgTeuLu3CGC8LqzEcyqpdiJ04bhBg&s=10' width='150'>",
+    "Title": "Dragon Ball T09",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Toriyama",
+    "Format": "Pocket",
+    "Saga": "Dragon Ball"
+  },
+  {
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkUgRBZwx4n08IVHAZFuEE4JGAzdP2bIvimp0EKtPBug&s=10' width='150'>",
+    "Title": "Dragon Ball T10",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Toriyama",
+    "Format": "Pocket",
+    "Saga": "Dragon Ball"
+  },
+  {
+    "Photo": "<img src='https://m.media-amazon.com/images/I/714KBKHM8AL._AC_UF1000,1000_QL80_.jpg' width='150'>",
+    "Title": "Dragon Ball T12",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Toriyama",
+    "Format": "Pocket",
+    "Saga": "Dragon Ball"
+  },
+  {
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTu18T_SNzKHSYfbV6wHhaDweM_6QAOR0EJRe1EGtJhlA&s=10' width='150'>",
+    "Title": "Dragon Ball T14",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Toriyama",
+    "Format": "Pocket",
+    "Saga": "Dragon Ball"
+  },
+  {
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa_Soj-NmfgrAbat1U3_1CicFTbd9Pca1j0X6sJ_fVvw&s=10' width='150'>",
+    "Title": "Dragon Ball T23",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Toriyama",
+    "Format": "Pocket",
+    "Saga": "Dragon Ball"
+  },
+  {
+    "Photo": "<img src='https://static.fnac-static.com/multimedia/PE/Images/FR/NR/4c/2a/00/10828/1507-1/tsp20240601075631/Dragon-Ball-sens-francais-Tome-25.jpg' width='150'>",
+    "Title": "Dragon Ball T25",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Toriyama",
+    "Format": "Pocket",
+    "Saga": "Dragon Ball"
   }
 ]
