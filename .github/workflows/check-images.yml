@@ -1,0 +1,36 @@
+name: Vérification des images cassées
+
+on:
+  schedule:
+    # S'exécute chaque dimanche à 10h00 UTC
+    - cron: '0 10 * * 0'
+  workflow_dispatch: # Permet de lancer la vérification manuellement à tout moment
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check-images:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+
+      - name: Configurer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Vérifier toutes les URLs d'images
+        run: python .github/scripts/check_images.py
+
+      - name: Créer une Issue si des images sont cassées
+        if: hashFiles('broken_images.md') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          DATE=$(date +'%d/%m/%Y')
+          gh issue create \
+            --title "🖼️ Images cassées détectées ($DATE)" \
+            --body-file broken_images.md
