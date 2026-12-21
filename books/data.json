@@ -2298,5 +2298,15 @@
     "Author": "Toriyama",
     "Format": "Pocket",
     "Saga": "Dragon Ball"
+  },
+  {
+    "Photo": "<img src='https://covers.openlibrary.org/b/id/9255229-L.jpg' width='150'>",
+    "Title": "The Da Vinci Code",
+    "ISBN": "9782266198356",
+    "Genre": "Roman",
+    "Sub-genre": "",
+    "Author": "Dan Brown",
+    "Format": "Pocket",
+    "Saga": ""
   }
 ]
