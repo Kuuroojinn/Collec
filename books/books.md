@@ -107,4 +107,10 @@
     <a href="all/all.html">All</a>
   </div>
 
+  <!-- Carte sagas -->
+  <div class="book-card">
+    <span class="book-icon">📜</span>
+    <a href="sagas/sagas.html">Sagas</a>
+  </div>
+
 </div>
