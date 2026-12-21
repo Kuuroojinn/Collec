@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sagas | Collec</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background-color: #11111b;
+      color: #cdd6f4;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 30px auto;
+      padding: 25px;
+      background-color: #1e1e2e;
+      border: 1px solid #313244;
+      border-radius: 12px;
+    }
+    h1 {
+      text-align: center;
+      color: #89b4fa;
+      border-bottom: 1px solid #313244;
+      padding-bottom: 12px;
+    }
+    .top-bar {
+      display: flex;
+      gap: 1rem;
+      align-items: center;
+      margin-bottom: 1.5rem;
+      flex-wrap: wrap;
+    }
+    .back {
+      background-color: #313244;
+      color: #cdd6f4;
+      text-decoration: none;
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-weight: 500;
+    }
+    .back:hover {
+      background-color: #89b4fa;
+      color: #11111b;
+    }
+    #sagaSearch {
+      flex: 1;
+      min-width: 220px;
+      padding: 10px 16px;
+      border-radius: 8px;
+      border: 1px solid #45475a;
+      background-color: #181825;
+      color: #cdd6f4;
+      font-size: 0.95rem;
+    }
+    .sagas-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 1.5rem;
+    }
+    .saga-card {
+      background-color: #181825;
+      border: 1px solid #313244;
+      border-radius: 12px;
+      padding: 1rem;
+      text-align: center;
+      cursor: pointer;
+      transition: transform 0.2s, border-color 0.2s;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .saga-card:hover {
+      transform: translateY(-5px);
+      border-color: #f9e2af;
+    }
+    .saga-card img {
+      height: 180px;
+      width: auto;
+      max-width: 100%;
+      object-fit: contain;
+      border-radius: 6px;
+      margin: 0 auto 0.8rem auto;
+    }
+    .saga-title {
+      font-weight: bold;
+      font-size: 1.1rem;
+      color: #cdd6f4;
+      margin-bottom: 0.4rem;
+    }
+    .saga-badge {
+      display: inline-block;
+      background: #313244;
+      color: #f9e2af;
+      padding: 4px 10px;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      font-weight: bold;
+    }
+    /* Fenêtre modale pour voir tous les tomes d'une saga */
+    .modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(17, 17, 27, 0.9);
+      z-index: 9999;
+      overflow-y: auto;
+      padding: 2rem 1rem;
+    }
+    .modal-content {
+      background: #1e1e2e;
+      border: 1px solid #f9e2af;
+      border-radius: 12px;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 1.5rem;
+    }
+    .tomes-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+      gap: 1rem;
+      margin-top: 1.2rem;
+    }
+    .tome-item {
+      background: #181825;
+      border: 1px solid #313244;
+      border-radius: 8px;
+      padding: 0.6rem;
+      text-align: center;
+      font-size: 0.85rem;
+    }
+    .tome-item img {
+      height: 140px;
+      object-fit: contain;
+      border-radius: 4px;
+      margin-bottom: 0.4rem;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h1>📚 Mes Sagas & Séries</h1>
+  <div class="top-bar">
+    <a href="../books.html" class="back">◂ Go back</a>
+    <input type="text" id="sagaSearch" placeholder="🔎 Filtrer une saga ou un auteur...">
+  </div>
+  <div id="sagasContainer" class="sagas-grid">Chargement des sagas...</div>
+</div>
+
+<!-- Popup détail des tomes -->
+<div id="sagaModal" class="modal">
+  <div class="modal-content">
+    <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #313244; padding-bottom: 0.8rem;">
+      <h2 id="modalSagaTitle" style="margin: 0; color: #f9e2af;"></h2>
+      <button id="closeSagaModal" style="background: #f38ba8; color: #11111b; border: none; padding: 6px 12px; border-radius: 6px; font-weight: bold; cursor: pointer;">Fermer</button>
+    </div>
+    <div id="modalTomesGrid" class="tomes-grid"></div>
+  </div>
+</div>
+
+<script>
+  let allSagas = [];
+
+  fetch("/Collec/books/data.json")
+    .then(res => res.json())
+    .then(data => {
+      const books = (Array.isArray(data) ? data : data.books || [])
+        .filter(b => b.Title && b.Title.trim() !== "" && b.Saga && b.Saga.trim() !== "");
+
+      const grouped = {};
+      books.forEach(book => {
+        const sagaName = book.Saga.trim();
+        if (!grouped[sagaName]) {
+          grouped[sagaName] = { name: sagaName, author: book.Author, genre: book.Genre, items: [] };
+        }
+        grouped[sagaName].items.push(book);
+      });
+
+      // Trie les tomes par numéro (T01, T02...) et les sagas par nombre de tomes décroissant
+      allSagas = Object.values(grouped).map(s => {
+        s.items.sort((a, b) => a.Title.localeCompare(b.Title, 'fr', { numeric: true }));
+        return s;
+      }).sort((a, b) => b.items.length - a.items.length);
+
+      renderSagas(allSagas);
+    });
+
+  function renderSagas(list) {
+    const container = document.getElementById("sagasContainer");
+    container.innerHTML = "";
+
+    list.forEach(saga => {
+      const card = document.createElement("div");
+      card.className = "saga-card";
+      const firstCover = saga.items[0].Photo || "";
+      card.innerHTML = `
+        <div>
+          ${firstCover}
+          <div class="saga-title">${saga.name}</div>
+          <div style="font-size: 0.85rem; color: #a6adc8; margin-bottom: 0.6rem;">${saga.author || ""}</div>
+        </div>
+        <div><span class="saga-badge">${saga.items.length} tome${saga.items.length > 1 ? 's' : ''}</span></div>
+      `;
+      card.onclick = () => openSaga(saga);
+      container.appendChild(card);
+    });
+  }
+
+  function openSaga(saga) {
+    document.getElementById("modalSagaTitle").innerText = `${saga.name} (${saga.items.length} tomes)`;
+    const grid = document.getElementById("modalTomesGrid");
+    grid.innerHTML = saga.items.map(tome => `
+      <div class="tome-item">
+        ${tome.Photo || ""}
+        <div style="font-weight: bold; color: #cdd6f4;">${tome.Title}</div>
+      </div>
+    `).join("");
+    document.getElementById("sagaModal").style.display = "block";
+  }
+
+  document.getElementById("sagaSearch").addEventListener("input", e => {
+    const q = e.target.value.toLowerCase().trim();
+    renderSagas(allSagas.filter(s => s.name.toLowerCase().includes(q) || (s.author || "").toLowerCase().includes(q)));
+  });
+
+  document.getElementById("closeSagaModal").onclick = () => document.getElementById("sagaModal").style.display = "none";
+  document.getElementById("sagaModal").onclick = e => { if (e.target.id === "sagaModal") e.target.style.display = "none"; };
+</script>
+
+</body>
+</html>
