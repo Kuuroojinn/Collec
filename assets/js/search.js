@@ -209,6 +209,91 @@ document.addEventListener("DOMContentLoaded", function () {
   modal.addEventListener("click", (e) => {
     if (e.target === modal) modal.style.display = "none";
   });
+    // 6. Mode "Étagère" (Grille de jaquettes/pochettes)
+  const shelfBtn = document.createElement("button");
+  shelfBtn.type = "button";
+  shelfBtn.innerText = "🖼️ Étagère";
+  shelfBtn.title = "Basculer entre la vue tableau et la grille de jaquettes";
+  shelfBtn.style.cssText = `
+    background-color: #89b4fa;
+    color: #11111b;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    cursor: pointer;
+    white-space: nowrap;
+    flex-shrink: 0;
+    transition: background-color 0.2s;
+  `;
+  topBar.appendChild(shelfBtn);
+
+  const shelfContainer = document.createElement("div");
+  shelfContainer.style.cssText = `
+    display: none;
+    grid-template-columns: repeat(auto-fill, minmax(145px, 1fr));
+    gap: 1.2rem;
+    margin-top: 1.2rem;
+  `;
+  tableContainer.parentNode.insertBefore(shelfContainer, tableContainer.nextSibling);
+
+  let isShelfMode = false;
+
+  function renderShelf() {
+    const table = tableContainer.querySelector("table");
+    if (!table) return;
+
+    const visibleRows = Array.from(table.querySelectorAll("tr")).filter(
+      (r) => r.querySelector("td") && r.style.display !== "none"
+    );
+
+    shelfContainer.innerHTML = visibleRows
+      .map((row) => {
+        const cells = row.querySelectorAll("td");
+        const imgHtml = cells[0]?.innerHTML || "";
+        const title = cells[1]?.innerText.trim() || "";
+        // Récupère la 3ème colonne (souvent Plateforme, Genre ou Année) en sous-titre
+        const subInfo = cells[2]?.innerText.trim() || "";
+
+        return `
+          <div style="background: #181825; border: 1px solid #313244; border-radius: 10px; padding: 0.8rem; text-align: center; display: flex; flex-direction: column; justify-content: space-between; transition: transform 0.2s, border-color 0.2s;"
+               onmouseover="this.style.transform='translateY(-4px)'; this.style.borderColor='#89b4fa';"
+               onmouseout="this.style.transform='none'; this.style.borderColor='#313244';">
+            <div style="display: flex; justify-content: center; align-items: center; min-height: 140px; margin-bottom: 0.6rem;">
+              ${imgHtml}
+            </div>
+            <div>
+              <div style="font-size: 0.88rem; font-weight: bold; color: #cdd6f4; line-height: 1.25; margin-bottom: 0.3rem;">${title}</div>
+              ${subInfo ? `<span style="display: inline-block; background: #313244; color: #89b4fa; font-size: 0.75rem; padding: 2px 8px; border-radius: 10px;">${subInfo}</span>` : ""}
+            </div>
+          </div>
+        `;
+      })
+      .join("");
+  }
+
+  shelfBtn.addEventListener("click", () => {
+    isShelfMode = !isShelfMode;
+    if (isShelfMode) {
+      renderShelf();
+      tableContainer.style.display = "none";
+      shelfContainer.style.display = "grid";
+      shelfBtn.innerText = "📋 Tableau";
+      shelfBtn.style.backgroundColor = "#f9e2af";
+    } else {
+      shelfContainer.style.display = "none";
+      tableContainer.style.display = "block";
+      shelfBtn.innerText = "🖼️ Étagère";
+      shelfBtn.style.backgroundColor = "#89b4fa";
+    }
+  });
+
+  // Met à jour la grille en temps réel quand on tape dans la barre de recherche
+  searchInput.addEventListener("input", () => {
+    if (isShelfMode) renderShelf();
+  });
+
 
   observer.observe(tableContainer, { childList: true, subtree: true });
 });
