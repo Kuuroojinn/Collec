@@ -123,5 +123,92 @@ document.addEventListener("DOMContentLoaded", function () {
     }
   });
 
+   // 5. Bouton "Tirage au sort" (pioche parmi les lignes visibles du tableau)
+  const randomBtn = document.createElement("button");
+  randomBtn.type = "button";
+  randomBtn.innerText = "🎲 Hasard";
+  randomBtn.title = "Choisir un élément au hasard dans cette liste";
+  randomBtn.style.cssText = `
+    background-color: #cba6f7;
+    color: #11111b;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    cursor: pointer;
+    white-space: nowrap;
+    flex-shrink: 0;
+    transition: transform 0.15s ease, background-color 0.2s;
+  `;
+  randomBtn.onmouseover = () => (randomBtn.style.backgroundColor = "#b4befe");
+  randomBtn.onmouseout = () => (randomBtn.style.backgroundColor = "#cba6f7");
+
+  topBar.appendChild(randomBtn);
+
+  // Création de la fenêtre modale (popup) pour afficher le résultat
+  const modal = document.createElement("div");
+  modal.style.cssText = `
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(17, 17, 27, 0.85);
+    z-index: 9999;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+  `;
+
+  modal.innerHTML = `
+    <div style="background: #1e1e2e; border: 2px solid #cba6f7; border-radius: 14px; padding: 1.8rem; max-width: 380px; width: 100%; text-align: center; box-shadow: 0 12px 30px rgba(0,0,0,0.5);">
+      <div style="font-size: 0.9rem; color: #cba6f7; font-weight: bold; margin-bottom: 0.8rem; text-transform: uppercase;">🎲 Sélection aléatoire</div>
+      <div id="randomResultContent" style="margin-bottom: 1.5rem; color: #cdd6f4;"></div>
+      <div style="display: flex; gap: 0.8rem; justify-content: center;">
+        <button id="rerollBtn" style="background: #89b4fa; color: #11111b; border: none; padding: 0.6rem 1.2rem; border-radius: 8px; font-weight: bold; cursor: pointer;">🔄 Relancer</button>
+        <button id="closeModalBtn" style="background: #313244; color: #cdd6f4; border: none; padding: 0.6rem 1.2rem; border-radius: 8px; font-weight: bold; cursor: pointer;">Fermer</button>
+      </div>
+    </div>
+  `;
+  document.body.appendChild(modal);
+
+  function pickRandomItem() {
+    const table = tableContainer.querySelector("table");
+    if (!table) return;
+
+    const visibleRows = Array.from(table.querySelectorAll("tr")).filter(
+      (r) => r.querySelector("td") && r.style.display !== "none"
+    );
+
+    if (visibleRows.length === 0) {
+      return alert("Aucun élément visible dans la liste pour effectuer un tirage !");
+    }
+
+    const chosenRow = visibleRows[Math.floor(Math.random() * visibleRows.length)];
+    const cells = Array.from(chosenRow.querySelectorAll("td"));
+
+    // Récupère l'image (1ère colonne), le titre (2ème) et les infos complémentaires
+    const imgHtml = cells[0] ? cells[0].innerHTML : "";
+    const titleText = cells[1] ? cells[1].innerText.trim() : "";
+    const extraInfos = cells
+      .slice(2)
+      .filter((td) => td.innerText.trim() !== "")
+      .map((td) => `<span style="background: #181825; border: 1px solid #313244; padding: 3px 8px; border-radius: 6px; font-size: 0.85rem;">${td.innerText.trim()}</span>`)
+      .join(" ");
+
+    document.getElementById("randomResultContent").innerHTML = `
+      <div style="margin-bottom: 1rem; display: flex; justify-content: center;">${imgHtml}</div>
+      <div style="font-size: 1.25rem; font-weight: bold; color: #89b4fa; margin-bottom: 0.8rem;">${titleText}</div>
+      <div style="display: flex; flex-wrap: wrap; gap: 0.4rem; justify-content: center;">${extraInfos}</div>
+    `;
+    modal.style.display = "flex";
+  }
+
+  randomBtn.addEventListener("click", pickRandomItem);
+  document.getElementById("rerollBtn").addEventListener("click", pickRandomItem);
+  document.getElementById("closeModalBtn").addEventListener("click", () => (modal.style.display = "none"));
+  modal.addEventListener("click", (e) => {
+    if (e.target === modal) modal.style.display = "none";
+  });
+
   observer.observe(tableContainer, { childList: true, subtree: true });
 });
