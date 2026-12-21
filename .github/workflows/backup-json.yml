@@ -1,0 +1,37 @@
+name: Backup quotidien des JSON (Max 10)
+
+on:
+  schedule:
+    # Se lance tous les jours à 00h00 UTC (01h00 ou 02h00 heure française)
+    - cron: '0 0 * * *'
+  workflow_dispatch: # Permet toujours de lancer un backup manuel en 1 clic
+
+permissions:
+  contents: write
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+
+      - name: Créer le backup du jour et nettoyer les anciens (Max 10)
+        run: |
+          DATE=$(date +'%Y-%m-%d')
+          mkdir -p "backups/$DATE"
+          cp games/data.json "backups/$DATE/games.json"
+          cp books/data.json "backups/$DATE/books.json"
+          cp music/data.json "backups/$DATE/music.json"
+
+          # Trie les dossiers par date décroissante et supprime tout ce qui dépasse les 10 premiers
+          cd backups
+          ls -1dt */ | tail -n +11 | xargs -r rm -rf
+
+      - name: Sauvegarder les backups sur le dépôt
+        run: |
+          git config user.name "Collec Backup Bot"
+          git config user.email "actions@github.com"
+          git add backups/
+          git diff --staged --quiet || git commit -m "chore: backup quotidien JSON ($(date +'%Y-%m-%d'))"
+          git push
