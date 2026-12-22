@@ -66,17 +66,17 @@
 
 <div class="cat-card">
   <span class="cat-icon">🎮</span>
-  <a href="games/games.md"> Games </a>
+  <a href="games/games.html"> Games </a>
 </div>
 
 <div class="cat-card">
   <span class="cat-icon">📚</span>
-  <a href="books/books.md"> Books </a>
+  <a href="books/books.html"> Books </a>
 </div>
 
 <div class="cat-card">
   <span class="cat-icon">🎶</span>
-  <a href="music/music.md">Music</a>
+  <a href="music/music.html">Music</a>
 </div>
 </div>
 
