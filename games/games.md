@@ -66,8 +66,19 @@
 
   <div class="cat-card">
     <div class="cat-icon"> <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Game-Boy-FL.png/960px-Game-Boy-FL.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" height=200> </div>
-    <a href="gb/gb.html">GB </a>
+    <a href="gb/gb.html">Nintendo Game Boy (Color) </a>
   </div>
+
+  <div class="cat-card">
+    <div class="cat-icon"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Nintendo-Game-Boy-Advance-Purple-FL.png/960px-Nintendo-Game-Boy-Advance-Purple-FL.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" height=200> </div>
+    <a href="gba/gba.html"> Nintendo Game Boy Advance </a>
+  </div>
+
+  <div class="cat-card">
+    <div class="cat-icon"> <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Nintendo_DS_Trans.png/960px-Nintendo_DS_Trans.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" height=200> </div>
+    <a href="ds/ds.html"> Nintendo DS </a>
+  </div>
+  
   </div>
 
 | <img width="330" height="1">Nintendo Game Boy (Color) <img width="330" height="1"> |<img width="330" height="1"> Nintendo Game Boy Advance<img width="330" height="1"> | <img width="330" height="1">Nintendo DS <img width="330" height="1">|
