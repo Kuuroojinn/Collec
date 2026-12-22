@@ -361,6 +361,51 @@ document.addEventListener("DOMContentLoaded", function () {
 
   badgeObserver.observe(tableContainer, { childList: true, subtree: true });
 
+    // 7. Bouton flottant "Haut de page"
+  const scrollTopBtn = document.createElement("button");
+  scrollTopBtn.type = "button";
+  scrollTopBtn.innerText = "⬆️";
+  scrollTopBtn.title = "Remonter en haut de la page";
+  scrollTopBtn.style.cssText = `
+    display: none;
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    background-color: #313244;
+    color: #cdd6f4;
+    border: 1px solid #45475a;
+    font-size: 1.2rem;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+    z-index: 999;
+    transition: background-color 0.2s, transform 0.2s;
+  `;
+
+  scrollTopBtn.onmouseover = () => {
+    scrollTopBtn.style.backgroundColor = "#89b4fa";
+    scrollTopBtn.style.color = "#11111b";
+    scrollTopBtn.style.transform = "translateY(-3px)";
+  };
+  scrollTopBtn.onmouseout = () => {
+    scrollTopBtn.style.backgroundColor = "#313244";
+    scrollTopBtn.style.color = "#cdd6f4";
+    scrollTopBtn.style.transform = "none";
+  };
+
+  scrollTopBtn.addEventListener("click", () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+
+  window.addEventListener("scroll", () => {
+    scrollTopBtn.style.display = window.scrollY > 350 ? "block" : "none";
+  });
+
+  document.body.appendChild(scrollTopBtn);
+
+
 
 
   observer.observe(tableContainer, { childList: true, subtree: true });
