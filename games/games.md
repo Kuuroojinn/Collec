@@ -23,13 +23,20 @@
     border-color: #89b4fa;
   }
   .cat-icon {
-    font-size: 3rem;
-    margin-bottom: 0.5rem;
-    display: block;
-    background-color: transparent !important;
-    max-height: 150px;
-    max-width: 150px;
-    position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height:130px;
+    margin: 0 auto 0.8rem auto;
+  }
+  .cat-icon img {
+    max-height: 100%;
+    max-width: 180px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    display:block;
   }
   .cat-card > a {
     display: block;
