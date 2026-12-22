@@ -27,6 +27,8 @@
     margin-bottom: 0.5rem;
     display: block;
     background-color: transparent !important;
+    max-height: 100px;
+    max-width: 100px;
   }
   .cat-card > a {
     display: block;
@@ -65,17 +67,17 @@
 <div class="cat-grid">
 
   <div class="cat-card">
-    <div class="cat-icon"> <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Game-Boy-FL.png/960px-Game-Boy-FL.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" max-height=200 max-width=200> </div>
+    <div class="cat-icon"> <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Game-Boy-FL.png/960px-Game-Boy-FL.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"> </div>
     <a href="gb/gb.html">Nintendo Game Boy (Color) </a>
   </div>
 
   <div class="cat-card">
-    <div class="cat-icon"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Nintendo-Game-Boy-Advance-Purple-FL.png/960px-Nintendo-Game-Boy-Advance-Purple-FL.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" max-height=200 max-width=200> </div>
+    <div class="cat-icon"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Nintendo-Game-Boy-Advance-Purple-FL.png/960px-Nintendo-Game-Boy-Advance-Purple-FL.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"> </div>
     <a href="gba/gba.html"> Nintendo Game Boy Advance </a>
   </div>
 
   <div class="cat-card">
-    <div class="cat-icon"> <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Nintendo_DS_Trans.png/960px-Nintendo_DS_Trans.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" max-height=200 max-width=200> </div>
+    <div class="cat-icon"> <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Nintendo_DS_Trans.png/960px-Nintendo_DS_Trans.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"> </div>
     <a href="ds/ds.html"> Nintendo DS </a>
   </div>
   
