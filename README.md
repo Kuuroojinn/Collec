@@ -85,7 +85,7 @@
 <div id="stats-container" style="margin-top: 2rem;"></div>
 <script src="/Collec/assets/js/stats.js"></script>
 <link rel="manifest" href="/Collec/manifest.json">
-<script>
+[//] #(<script>)
   if ("serviceWorker" in navigator) {
     navigator.serviceWorker.register("/Collec/sw.js");
   }
