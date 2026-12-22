@@ -6,11 +6,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>{{ page.title | default: site.title }}</title>
     <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
-    <script src="/Collec/assets/js/navbar.js"></script>
   </head>
   <body>
     <div class="container-lg px-3 my-5 markdown-body">
       {{ content }}
     </div>
+    <script src="/Collec/assets/js/navbar.js"></script>
   </body>
 </html>
