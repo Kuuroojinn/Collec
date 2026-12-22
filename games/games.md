@@ -26,7 +26,7 @@
     font-size: 3rem;
     margin-bottom: 0.5rem;
     display: block;
-    background: #1e1e2e;
+    color: #1e1e2e;
   }
   .cat-card > a {
     display: block;
@@ -65,7 +65,7 @@
 <div class="cat-grid">
 
   <div class="cat-card">
-    <span class="cat-icon"> GB Color </span>
+    <span class="cat-icon">  </span>
     <a href="gb/gb.html"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Game-Boy-FL.png/960px-Game-Boy-FL.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" height=200> </a>
   </div>
   </div>
