@@ -103,6 +103,33 @@
     <div class="cat-icon"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Sega-Master-System-MkII-Console-FL.png/960px-Sega-Master-System-MkII-Console-FL.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"> </div>
     <a href="sms/sms.html"> Sega Master System </a>
   </div>
+
+  <div class="cat-card">
+    <div class="cat-icon"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/PSX-Console-wController.png/960px-PSX-Console-wController.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"></div>
+    <a href="psx/psx.html">Playstation</a>
+  </div>
+
+  <div class="cat-card">
+    <div class="cat-icon"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/PS2-Fat-Console-Set.png/960px-PS2-Fat-Console-Set.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"></div>
+    <a href="ps2/ps2.html"> Playstation 2 </a>
+  </div>
+
+  <div class="cat-card">
+    <div class="cat-icon"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Black_Playstation_3_icon.png/960px-Black_Playstation_3_icon.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"></div>
+    <a href="ps3/ps3.html">Playstation 3 </a>
+  </div>
+
+  <div class="cat-card">
+    <div class="cat-icon"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/PS4-Console-wDS4.png/960px-PS4-Console-wDS4.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"> </div>
+    <a href="ps4/ps4.html"> Playstation 4 </a>
+  </div>
+
+  <div class="cat-card">
+    <div class="cat-icon"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/PlayStation_Vita_Slim.png/960px-PlayStation_Vita_Slim.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"></div>
+    <a href="vita/vita.html"> Playstation Vita</a>
+  </div>
+
+  
   
   </div>
 
