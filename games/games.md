@@ -1,5 +1,74 @@
 # My list of games  
 
+<style> 
+  .cat-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+  }
+  .cat-card {
+    background: #1e1e2e;
+    border: 1px solid #313244;
+    border-radius: 12px;
+    padding: 1.5rem;
+    text-align: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.15);
+  }
+
+  .cat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+    border-color: #89b4fa;
+  }
+  .cat-icon {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+    display: block;
+  }
+  .cat-card > a {
+    display: block;
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #cdd6f4 !important;
+    text-decoration: none;
+    margin-bottom: 0.8rem;
+  }
+  .cat-card > a:hover {
+    color: #89b4fa !important;
+  }
+  .sub-links{
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    margin-top: 0.8rem;
+    padding-top: 0.8rem;
+    border-top: 1px solid #313244;
+  }
+  .sub-links a {
+    background: #313244;
+    color: #a6adc8 !important;
+    padding: 0.35rem 0.85rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    text-decoration: none;
+    transition: background 0.2s, color 0.2s;
+  }
+  .sub-links a:hover {
+    background: #89b4fa;
+    color: #11111b !important;
+  }
+</style>
+<div class="cat-grid">
+
+  <div class="cat-card">
+    <span class="cat-icon"> <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Game-Boy-FL.png/960px-Game-Boy-FL.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" height=200> </span>
+    <a href="gb/gb.html"> Game Boy (Color) </a>
+  </div>
+  </div>
+
 | <img width="330" height="1">Nintendo Game Boy (Color) <img width="330" height="1"> |<img width="330" height="1"> Nintendo Game Boy Advance<img width="330" height="1"> | <img width="330" height="1">Nintendo DS <img width="330" height="1">|
 | :---: | :---: | :---: |
 | [<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Game-Boy-FL.png/960px-Game-Boy-FL.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" height=200>](gb/gb.html) | [<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Nintendo-Game-Boy-Advance-Purple-FL.png/960px-Nintendo-Game-Boy-Advance-Purple-FL.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" height=200>](gba/gba.html) | [<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Nintendo_DS_Trans.png/960px-Nintendo_DS_Trans.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" height=200>](ds/ds.html) |
