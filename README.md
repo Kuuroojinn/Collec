@@ -21,3 +21,6 @@ Key features include:
 
 > [!WARNING]
 > **Self-Hosting Notice:** This repository is tailored for my personal setup. If you fork or clone this project to use it for your own collection, you will need to update hardcoded repository paths (`/Collec/`) and GitHub Pages URLs across the stylesheets, scripts, and PWA manifest to make it functional.
+
+## License
+This project is free to use, copy, modify, and distribute by anyone for **non-commercial purposes only** (inspired by [CC BY-NC 4.0](https://creativecommons.org)). Attribution is not required, but selling this code or any derivative work is strictly prohibited.
