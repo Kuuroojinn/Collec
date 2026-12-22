@@ -123,4 +123,24 @@ document.addEventListener("DOMContentLoaded", async function () {
   } catch (err) {
     container.innerHTML = `<p style="color: #f38ba8; text-align: center;">Impossible de charger les statistiques.</p>`;
   }
+
+  // Barre de navigation sur les pages Markdown
+(function() {
+  if (document.querySelector("nav")) return;
+  const path = window.location.pathname.toLowerCase();
+  const navLinks = [
+    { label: "🏠 Accueil", href: "/Collec/", active: path === "/collec/" || path.endsWith("/index.html") },
+    { label: "🎮 Jeux", href: "/Collec/games/games.html", active: path.includes("/games/") },
+    { label: "📚 Livres", href: "/Collec/books/books.html", active: path.includes("/books/") },
+    { label: "💿 Musique", href: "/Collec/music/music.html", active: path.includes("/music/") }
+  ];
+
+  const navbar = document.createElement("nav");
+  navbar.style.cssText = "display: flex; justify-content: center; gap: 0.6rem; flex-wrap: wrap; background-color: #181825; border-bottom: 1px solid #313244; padding: 0.7rem 1rem; margin-bottom: 1.5rem; border-radius: 10px;";
+  navbar.innerHTML = navLinks.map(l => `<a href="${l.href}" style="padding: 6px 14px; border-radius: 8px; font-size: 0.9rem; font-weight: 600; text-decoration: none; background-color: ${l.active ? "#313244" : "transparent"}; color: ${l.active ? "#89b4fa" : "#a6adc8"}; border: 1px solid ${l.active ? "#45475a" : "transparent"};">${l.label}</a>`).join("");
+
+  const mainContainer = document.querySelector(".markdown-body") || document.body;
+  mainContainer.insertBefore(navbar, mainContainer.firstChild);
+})();
+
 });
