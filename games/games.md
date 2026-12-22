@@ -129,13 +129,32 @@
     <a href="vita/vita.html"> Playstation Vita</a>
   </div>
 
-  
-  
+  <div class="cat-card">
+    <div class="cat-icon"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Xbox-Console-Set.png/960px-Xbox-Console-Set.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"></div>
+    <a href="xbox/xbox.html"> Xbox </a>
   </div>
 
+  <div class="cat-card">
+    <div class="cat-icon"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Xbox-360-Pro-wController.png/960px-Xbox-360-Pro-wController.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"></div>
+    <a href="x360/x360.html"> Xbox 360 </a>
+  </div>
+
+  <div class="cat-card">
+    <div class="cat-icon"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Microsoft-Xbox-One-Console-wKinect.png/960px-Microsoft-Xbox-One-Console-wKinect.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"></div>
+    <a href="xsx/xsx.html">Xbox One/Series </a>
+  </div>
+
+  <div class="cat-card">
+    <div class="cat-icon"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/SNES_controller_simple_art_no_background_variant.png/960px-SNES_controller_simple_art_no_background_variant.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"></div>
+    <a href="all/all.html">All</a>
+  </div>
+  
+  </div>
+<!--
 | <img width="330" height="1">Playstation<img width="330" height="1"> | <img width="330" height="1">Playstation 2<img width="330" height="1"> | <img width="330" height="1">Playstation 3<img width="330" height="1"> |
 | [<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/PSX-Console-wController.png/960px-PSX-Console-wController.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail">](psx/psx.html) | [<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/PS2-Fat-Console-Set.png/960px-PS2-Fat-Console-Set.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" height=200>](ps2/ps2.html) | [<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Black_Playstation_3_icon.png/960px-Black_Playstation_3_icon.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" height=200>](ps3/ps3.html) |
 | <img width="330" height="1">Xbox<img width="330" height="1"> | <img width="330" height="1">Xbox 360<img width="330" height="1"> | <img width="330" height="1">Xbox One / Series<img width="330" height="1"> |
 | [<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Xbox-Console-Set.png/960px-Xbox-Console-Set.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail">](xbox/xbox.html) | [<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Xbox-360-Pro-wController.png/960px-Xbox-360-Pro-wController.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" height=200>](x360/x360.html) | [<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Microsoft-Xbox-One-Console-wKinect.png/960px-Microsoft-Xbox-One-Console-wKinect.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" height=200>](xsx/xsx.html) |
 | <img width="330" height="1">Playstation Vita<img width="330" height="1"> |<img width="330" height="1"> PS4 <img width="330" height="1"> | <img width="330" height="1"> ALL <img width="330" height="1"> |
 | [<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/PlayStation_Vita_Slim.png/960px-PlayStation_Vita_Slim.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail">](vita/vita.html) | [<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/PS4-Console-wDS4.png/960px-PS4-Console-wDS4.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" height=200>](ps4/ps4.html) | [<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/SNES_controller_simple_art_no_background_variant.png/960px-SNES_controller_simple_art_no_background_variant.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="200">](all/all.html) |
+--> 
