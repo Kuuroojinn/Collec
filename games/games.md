@@ -65,7 +65,7 @@
 <div class="cat-grid">
 
   <div class="cat-card">
-    <span class="cat-icon"> <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Game-Boy-FL.png/960px-Game-Boy-FL.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" height=200> </span>
+    <div class="cat-icon"> <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Game-Boy-FL.png/960px-Game-Boy-FL.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" height=200> </span>
     <a href="gb/gb.html">GB </a>
   </div>
   </div>
