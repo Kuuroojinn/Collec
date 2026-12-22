@@ -88,14 +88,24 @@
     <div class="cat-icon"> <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Nintendo_DS_Trans.png/960px-Nintendo_DS_Trans.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"> </div>
     <a href="ds/ds.html"> Nintendo DS </a>
   </div>
+
+  <div class="cat-card">
+    <div class="cat-icon"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Nintendo-3DS-AquaOpen.png/960px-Nintendo-3DS-AquaOpen.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"> </div>
+    <a href="3ds/3ds.html">Nintendo 3DS</a>
+  </div>
+
+  <div class="cat-card">
+    <div class="cat-icon"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Nintendo_Switch_Lite_representation.png/960px-Nintendo_Switch_Lite_representation.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"> </div>
+    <a href="switch/switch.html"> Nintendo Switch </a>
+  </div>
+
+  <div class="cat-card">
+    <div class="cat-icon"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Sega-Master-System-MkII-Console-FL.png/960px-Sega-Master-System-MkII-Console-FL.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"> </div>
+    <a href="sms/sms.html"> Sega Master System </a>
+  </div>
   
   </div>
 
-| <img width="330" height="1">Nintendo Game Boy (Color) <img width="330" height="1"> |<img width="330" height="1"> Nintendo Game Boy Advance<img width="330" height="1"> | <img width="330" height="1">Nintendo DS <img width="330" height="1">|
-| :---: | :---: | :---: |
-| [<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Game-Boy-FL.png/960px-Game-Boy-FL.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" height=200>](gb/gb.html) | [<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Nintendo-Game-Boy-Advance-Purple-FL.png/960px-Nintendo-Game-Boy-Advance-Purple-FL.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" height=200>](gba/gba.html) | [<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Nintendo_DS_Trans.png/960px-Nintendo_DS_Trans.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" height=200>](ds/ds.html) |
-| <img width="330" height="1">Nintendo 3DS<img width="330" height="1"> | <img width="330" height="1">Nintendo Switch<img width="330" height="1"> | <img width="330" height="1">Sega Master System<img width="330" height="1"> |
-| [<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Nintendo-3DS-AquaOpen.png/960px-Nintendo-3DS-AquaOpen.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" height=200>](3ds/3ds.html) | [<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Nintendo_Switch_Lite_representation.png/960px-Nintendo_Switch_Lite_representation.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail">](switch/switch.html) | [<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Sega-Master-System-MkII-Console-FL.png/960px-Sega-Master-System-MkII-Console-FL.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" height=200>](sms/sms.html) |
 | <img width="330" height="1">Playstation<img width="330" height="1"> | <img width="330" height="1">Playstation 2<img width="330" height="1"> | <img width="330" height="1">Playstation 3<img width="330" height="1"> |
 | [<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/PSX-Console-wController.png/960px-PSX-Console-wController.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail">](psx/psx.html) | [<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/PS2-Fat-Console-Set.png/960px-PS2-Fat-Console-Set.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" height=200>](ps2/ps2.html) | [<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Black_Playstation_3_icon.png/960px-Black_Playstation_3_icon.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail" height=200>](ps3/ps3.html) |
 | <img width="330" height="1">Xbox<img width="330" height="1"> | <img width="330" height="1">Xbox 360<img width="330" height="1"> | <img width="330" height="1">Xbox One / Series<img width="330" height="1"> |
