@@ -27,8 +27,9 @@
     margin-bottom: 0.5rem;
     display: block;
     background-color: transparent !important;
-    max-height: 100px;
-    max-width: 100px;
+    max-height: 150px;
+    max-width: 150px;
+    position: center;
   }
   .cat-card > a {
     display: block;
