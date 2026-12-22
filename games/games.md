@@ -26,6 +26,7 @@
     font-size: 3rem;
     margin-bottom: 0.5rem;
     display: block;
+    background: #1e1e2e;
   }
   .cat-card > a {
     display: block;
