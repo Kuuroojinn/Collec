@@ -64,27 +64,30 @@
 
 <div class="cat-grid">
 
-<div class="cat-card">
-  <span class="cat-icon">🎮</span>
-  <a href="games/games.html"> Games </a>
-</div>
+  <div class="cat-card">
+    <span class="cat-icon">🎮</span>
+    <a href="games/games.html"> Games </a>
+  </div>
 
-<div class="cat-card">
-  <span class="cat-icon">📚</span>
-  <a href="books/books.html"> Books </a>
-</div>
+  <div class="cat-card">
+    <span class="cat-icon">📚</span>
+    <a href="books/books.html"> Books </a>
+  </div>
 
-<div class="cat-card">
-  <span class="cat-icon">🎶</span>
-  <a href="music/music.html">Music</a>
-</div>
+  <div class="cat-card">
+    <span class="cat-icon">🎶</span>
+    <a href="music/music.html">Music</a>
+  </div>
 </div>
 
 
 
 <div id="stats-container" style="margin-top: 2rem;"></div>
+
 <script src="/Collec/assets/js/stats.js"></script>
+
 <link rel="manifest" href="/Collec/manifest.json">
+
 <script>
   if ("serviceWorker" in navigator) {
     navigator.serviceWorker.register("/Collec/sw.js");
