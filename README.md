@@ -2,7 +2,7 @@
 
 A lightweight, static web application designed to manage, track, and browse personal collections (video games, books, and music) from any device, anywhere—including offline.
 
-🌐 **Live Site:** [kuuroojinn.github.io/Collec](https://github.io)
+🌐 **Live Site:** [kuuroojinn.github.io/Collec](https://kuuroojinn.github.io/Collec)
 
 ## About the Project
 Collec was built as a zero-backend, easy-to-maintain personal catalog. Instead of relying on heavy databases or third-party tracking apps, the entire collection is stored in simple JSON files directly inside this repository and rendered dynamically on the web. 
