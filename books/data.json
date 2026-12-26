@@ -2308,5 +2308,65 @@
     "Author": "Dan Brown",
     "Format": "Pocket",
     "Saga": ""
+  },
+  {
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2M7hwWROTS2GROkX6qIGPvsDItYMnF8kXbWwZsECBlPWfUDnB57BIQudn&s=10' width='150'>",
+    "Title": "One Punch Man T21",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "One / Murata",
+    "Format": "Pocket",
+    "Saga": "One Punch Man"
+  },
+  {
+    "Photo": "<img src='https://static.fnac-static.com/multimedia/PE/Images/FR/NR/c4/da/29/19520196/1507-1/tsp20260922082200/The-Jojolands-T07-Caches-dans-l-espace.jpg' width='150'>",
+    "Title": "The Jojolands T07",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Shonen",
+    "Author": "Hirohiko Araki",
+    "Format": "Pocket",
+    "Saga": "JJBA"
+  },
+  {
+    "Photo": "<img src='https://static.fnac-static.com/multimedia/PE/Images/FR/NR/45/c5/64/6604101/1507-1/tsp20261110102153/Rap-francais-Une-exploration-en-100-albums.jpg' width='150'>",
+    "Title": "Rap français - Une exploration en 100 albums",
+    "ISBN": "",
+    "Genre": "Doc",
+    "Sub-genre": "Music",
+    "Author": "Mehdi Maizi",
+    "Format": "Pocket",
+    "Saga": ""
+  },
+  {
+    "Photo": "<img src='https://static.fnac-static.com/multimedia/PE/Images/FR/NR/86/5d/29/19488134/1507-1/tsp20261202114912/Absolute-Batman-Tome-2.jpg' width='150'>",
+    "Title": "Absolute Batman T02",
+    "ISBN": "",
+    "Genre": "Comics",
+    "Sub-genre": "DC",
+    "Author": "",
+    "Format": "Full-Size",
+    "Saga": "Batman"
+  },
+  {
+    "Photo": "<img src='https://media.hachette.fr/imgArticle/GLENAT/2026/9782344073964-001-X.jpeg?source=web&v=93ecf482e2e5c72833b3da433014d290' width='150'>",
+    "Title": "Berserk Prestige T06",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Seinen",
+    "Author": "Kentaro Miura",
+    "Format": "Full-Size",
+    "Saga": "Berserk"
+  },
+  {
+    "Photo": "<img src='https://static.fnac-static.com/multimedia/PE/Images/FR/NR/5d/31/36/20328797/1507-1/tsp20260925092414/The-Art-of-Junji-Ito-Collection.jpg' width='150'>",
+    "Title": "The art of Junji Ito Collection",
+    "ISBN": "",
+    "Genre": "Manga",
+    "Sub-genre": "Seinen",
+    "Author": "Junji Ito",
+    "Format": "Full-Size",
+    "Saga": ""
   }
 ]
