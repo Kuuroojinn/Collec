@@ -1,0 +1,434 @@
+[
+  {
+    "Photo": "<img src=\"https://i.discogs.com/UUnChYsluThIYmuGbpqRN4Uq0hV2nAHFcuUG9UOCkE0/rs:fit/g:sm/q:90/h:583/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI1ODIz/NjAyLTE2NzQyMDMy/NjItMTEwNi5qcGVn.jpeg\" width=\"150\">",
+    "Artist": "Nirvana",
+    "Title": "Nevermind",
+    "Date": "1991",
+    "Type": "Album",
+    "Style": "Rock",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src=\"https://i.discogs.com/ZNHCc_2QjdbFftseh84ploWB6C0dx2YMnkVmcszXCYA/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTYwODM0/Ni0xMTkxMDMyMjU0/LmpwZWc.jpeg\" width=\"150\">",
+    "Artist": "System Of A Down",
+    "Title": "Toxicity",
+    "Date": "2001",
+    "Type": "Album",
+    "Style": "Metal",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src=\"https://i.discogs.com/EWxPXODE0YtZwHUWpjy581jXpFnssiv-1Ei6q1FXL-U/rs:fit/g:sm/q:90/h:600/w:594/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU0NTQ4/MC0xNTc1MzI5OTk0/LTQyNDEuanBlZw.jpeg\" width=\"150\">",
+    "Artist": "Slipknot",
+    "Title": "Slipknot",
+    "Date": "1999",
+    "Type": "Album",
+    "Style": "Metal",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src='https://i.discogs.com/n9BtVuF-dJtmghgg5MhBtN_nME-Wqb4SboSfeBxnWVE/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEwMTMz/NTM4LTE0OTIyMDQ5/NjMtMzE5Ni5qcGVn.jpeg' width='150'>",
+    "Artist": "Kendrick Lamar",
+    "Title": "DAMN.",
+    "Date": "2017",
+    "Type": "Album",
+    "Style": "Hip-Hop",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src='https://i.discogs.com/Q--XaOKRjL3jRDVYNAfRCh_VQjiDc-NAaNm2cEmQl7A/rs:fit/g:sm/q:90/h:586/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3OTAy/NS0xMzg0OTY0ODU2/LTM3NzIuanBlZw.jpeg' width='150'>",
+    "Artist": "Deftones",
+    "Title": "Around the fur",
+    "Date": "1997",
+    "Type": "Album",
+    "Style": "Metal",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src='https://i.discogs.com/Za3tLn3OKkor1P1QYomKADXinr41wCBaxJZcGaLZhPY/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTIzODM2/OS0xNjUwODE4MzMw/LTg1OTkuanBlZw.jpeg' width='150'>",
+    "Artist": "2Pac",
+    "Title": "All eyes on me",
+    "Date": "1996",
+    "Type": "Album",
+    "Style": "Hip-Hop",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src='https://i.discogs.com/bfqbh8OgQQ4lL7qvDPosi3cpOMvuqu3YaPDtAFIv8KU/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTE2OTY5/MDE0LTE2MTA4ODIx/ODQtOTczNi5qcGVn.jpeg' width='150'>",
+    "Artist": "Eminem",
+    "Title": "The Eminem Show",
+    "Date": "2002",
+    "Type": "Album",
+    "Style": "Hip-Hop",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src='https://i.discogs.com/SlusK0BeTdYwT5Ch9HGzAiYJN-U-X_iDjXPQFQZINJ4/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEzNDMz/NjAtMTUzMDM1Mjky/OC0zODIxLmpwZWc.jpeg' width='150'>",
+    "Artist": "La Clinique",
+    "Title": "Tout saigne",
+    "Date": "2000",
+    "Type": "Album",
+    "Style": "Rap Fr",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src='https://i.discogs.com/5QAVftummBBalg5HlIDLz0RKI4VJ5aYPzIWtBEsPp8c/rs:fit/g:sm/q:90/h:597/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU3MDM2/OC0xNjI0NDA1NjMz/LTE1NzEuanBlZw.jpeg' width='150'>",
+    "Artist": "Various",
+    "Title": "Taxi - B.O. du film",
+    "Date": "1998",
+    "Type": "Album",
+    "Style": "Rap Fr",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src='https://i.discogs.com/MMb--WEph2Syd9zriAiXTPEKgxmvLCVWfThWYNLXaNQ/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4Njcy/Ny0xNDkwOTAyNjQ0/LTY1OTIuanBlZw.jpeg' width='150'>",
+    "Artist": "Various",
+    "Title": "Taxi 2 - One Shot",
+    "Date": "2000",
+    "Type": "Album",
+    "Style": "Rap Fr",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src='https://i.discogs.com/L4qg0QmgWAZIsU5NIY-F6ekFB93ZwYDTBCB-t8RDdT0/rs:fit/g:sm/q:90/h:598/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTk2MzI5/NS0xNDg1OTQ3ODg0/LTM4MzAuanBlZw.jpeg' width='150'>",
+    "Artist": "Doc Gyneco",
+    "Title": "Première consultation",
+    "Date": "1996",
+    "Type": "Album",
+    "Style": "Rap Fr",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src='https://i.discogs.com/ijIUNhH--0OKzKuKv-aLpgFkb7lr6OQVb5FcAF_aW0U/rs:fit/g:sm/q:90/h:594/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM3NTk3/OS0xNDkxNzAwMzQ3/LTcyNjMuanBlZw.jpeg' width='150'>",
+    "Artist": "Nirvana",
+    "Title": "In Utero - 30th anniversary edition",
+    "Date": "2023",
+    "Type": "Album",
+    "Style": "Rock",
+    "Cover": "Semi-Soft"
+  },
+  {
+    "Photo": "<img src='https://i.discogs.com/mL1wMu44WVR1JTFlOwS6Mh1E8NC66XSCr0WVg5SfGUw/rs:fit/g:sm/q:90/h:539/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTI0NTY0/MjQ4LTE2NjM1OTc4/MzMtNjAxNi5qcGVn.jpeg' width='150'>",
+    "Artist": "Stupeflip",
+    "Title": "Stup Forever",
+    "Date": "2022",
+    "Type": "Album",
+    "Style": "Alt",
+    "Cover": "Semi-Soft"
+  },
+  {
+    "Photo": "<img src='https://i.discogs.com/0m9adSJO-pWPRlWpwczRCUJfTokcREPbsmZMprEs1-o/rs:fit/g:sm/q:90/h:592/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTcyNTIx/MTEtMTY5NzM4MTkw/MS0yMjg3LmpwZWc.jpeg' width='150'>",
+    "Artist": "Tame Impala",
+    "Title": "Currents",
+    "Date": "2015",
+    "Type": "Album",
+    "Style": "Alt",
+    "Cover": "Semi-Soft"
+  },
+  {
+    "Photo": "<img src='https://i.discogs.com/nC1TBvSS_ZiDfTdV3tKjHrGoZMZ-rSHiY2Lp9n03u4A/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTMwOTYy/NzEwLTE3MTgzOTM4/OTEtNTM0Ny5qcGVn.jpeg' width='150'>",
+    "Artist": "$uicideboy$",
+    "Title": "New World Depression",
+    "Date": "",
+    "Type": "Album",
+    "Style": "Hip-Hop",
+    "Cover": "Soft"
+  },
+  {
+    "Photo": "<img src='https://i.discogs.com/znYFEH11OW98_F65ykdN0ezCLychYCQ_xEZbYhaZnE8/rs:fit/g:sm/q:90/h:600/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM0Njk5/MjcyLTE3NTQwMjQy/NjMtNzU5NC5qcGVn.jpeg' width='150'>",
+    "Artist": "$uicideboy$",
+    "Title": "Thy Kingdom Come",
+    "Date": "2025",
+    "Type": "Album",
+    "Style": "Hip-Hop",
+    "Cover": "Soft"
+  },
+  {
+    "Photo": "<img src='https://i.discogs.com/rGdN4lyUNP4kYVgRR1wfKOQq_pWoOy7P4uxx-wujLlU/rs:fit/g:sm/q:90/h:506/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTM1Mzc5/NDUtMTQyMzQyMDAy/Ny0zNTQ3LmpwZWc.jpeg' width='150'>",
+    "Artist": "Limp Bizkit",
+    "Title": "Take a look around",
+    "Date": "2000",
+    "Type": "Single",
+    "Style": "Alt",
+    "Cover": "Soft"
+  },
+  {
+    "Photo": "<img src='https://i.discogs.com/p7w7EBSfUqISfDHDJVmeXW_J18i6Pp3Qn7M5-elrJCw/rs:fit/g:sm/q:90/h:160/w:160/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTU4OTkx/NTEtMTQwNTc4MDI5/NS03MjcwLmpwZWc.jpeg' width='150'>",
+    "Artist": "Pause",
+    "Title": "Pause",
+    "Date": "2006",
+    "Type": "Album",
+    "Style": "Alt",
+    "Cover": "Soft"
+  },
+  {
+    "Photo": "<img src='https://i.discogs.com/QaghLrqN4g2dgVN2octY0QQg4QC-37D7Ci2j0MO71X4/rs:fit/g:sm/q:90/h:596/w:600/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTc2NTM0/MC0xNTEwNzUzODQ4/LTUwOTkuanBlZw.jpeg' width='150'>",
+    "Artist": "Various",
+    "Title": "Hostile Hip-Hop",
+    "Date": "1996",
+    "Type": "Album",
+    "Style": "Rap Fr",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src='https://dn710001.ca.archive.org/0/items/mbid-88e95ea5-b609-4f8b-b0cb-69896eef2f47/mbid-88e95ea5-b609-4f8b-b0cb-69896eef2f47-43406101614_thumb500.jpg' width='150'>",
+    "Artist": "Alpha Wann",
+    "Title": "Une main lave l'autre",
+    "Date": "2018",
+    "Type": "Album",
+    "Style": "Rap Fr",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src='https://static.fnac-static.com/multimedia/Images/FR/NR/fe/99/2e/19831294/1540-1/tsp20260129160914/Thy-Will-Be-Done.jpg' width='150'>",
+    "Artist": "$uicideboy$",
+    "Title": "Thy WIll Be Done",
+    "Date": "2025",
+    "Type": "Album",
+    "Style": "Hip-Hop",
+    "Cover": "Soft"
+  },
+  {
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxyrzGN-l6Fn8U3GqGcGBG-FexisT2UeV0fgrNBvhfM19DlI-VwwoQCi8&s=10' width='150'>",
+    "Artist": "La Clinique",
+    "Title": "La Playa",
+    "Date": "1999",
+    "Type": "Single",
+    "Style": "Rap Fr",
+    "Cover": "Soft"
+  },
+  {
+    "Photo": "<img src='https://m.media-amazon.com/images/I/51I2Qj35TpL._UF894,1000_QL80_.jpg' width='150'>",
+    "Artist": "Eminem",
+    "Title": "My name is",
+    "Date": "1999",
+    "Type": "Single",
+    "Style": "Hip-Hop",
+    "Cover": "Soft"
+  },
+  {
+    "Photo": "<img src='https://img.leboncoin.fr/api/v1/lbcpb1/images/d6/7a/27/d67a272ad0281f778b633195e596e3a5c7194ea1.jpg?rule=ad-image' width='150'>",
+    "Artist": "Alphonse Brown",
+    "Title": "Le Frunkp",
+    "Date": "2003",
+    "Type": "Single",
+    "Style": "Other",
+    "Cover": "Soft"
+  },
+  {
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTp1mC-SAVrRgg38e_3WSiG1dT0y4bsvNlmSi7Glu1JSs8oPZVIdwRJjO0&s=10' width='150'>",
+    "Artist": "Noir Désir",
+    "Title": "Veuillez rendre l'ame (à qui elle appartient)",
+    "Date": "1989",
+    "Type": "Album",
+    "Style": "Rock",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src='https://dn710708.ca.archive.org/0/items/mbid-151e5b18-075f-4597-b382-059a2333573e/mbid-151e5b18-075f-4597-b382-059a2333573e-1157142295_thumb500.jpg' width='150'>",
+    "Artist": "Pierpoljak",
+    "Title": "Kingston Karma",
+    "Date": "1998",
+    "Type": "Album",
+    "Style": "Reggae",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src='https://dn710109.ca.archive.org/0/items/mbid-3df03311-b0dc-4b99-895b-24db8b1b2c9c/mbid-3df03311-b0dc-4b99-895b-24db8b1b2c9c-26100238340_thumb500.jpg' width='150'>",
+    "Artist": "Manu Chao",
+    "Title": "Clandestino",
+    "Date": "1998",
+    "Type": "Album",
+    "Style": "Reggae",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src='https://dn710706.ca.archive.org/0/items/mbid-99c0c491-9b55-4bc1-81ab-fa446065d881/mbid-99c0c491-9b55-4bc1-81ab-fa446065d881-1150653221_thumb500.jpg' width='150'>",
+    "Artist": "Mano Negra",
+    "Title": "Best of Mano Negra",
+    "Date": "1998",
+    "Type": "Compilation",
+    "Style": "Reggae",
+    "Cover": "Semi-Soft"
+  },
+  {
+    "Photo": "<img src='https://dn721802.ca.archive.org/0/items/mbid-cb4db4e3-2ae6-4420-870c-66b4537d38ab/mbid-cb4db4e3-2ae6-4420-870c-66b4537d38ab-37125043251_thumb500.jpg' width='150'>",
+    "Artist": "Pierpoljak",
+    "Title": "Je fais c'que j'veux",
+    "Date": "2003",
+    "Type": "Album",
+    "Style": "Reggae",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src='https://i.discogs.com/qLkt9Xi2sNDQK6mv2OPrYNHqODYPm4AEoGHOyEUf72w/rs:fit/g:sm/q:40/h:300/w:300/czM6Ly9kaXNjb2dz/LWRhdGFiYXNlLWlt/YWdlcy9SLTEyNzU0/NDgtMTYyNzAyNDM5/OC04MjY3LmpwZWc.jpeg' width='150'>",
+    "Artist": "Bob Marley",
+    "Title": "The Gold Collection",
+    "Date": "1992",
+    "Type": "Compilation",
+    "Style": "Reggae",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src='https://dn721809.ca.archive.org/0/items/mbid-8fbfcac7-e2f7-4f28-98d6-6703a4ffa168/mbid-8fbfcac7-e2f7-4f28-98d6-6703a4ffa168-34295340298_thumb500.jpg' width='150'>",
+    "Artist": "Bob Marley",
+    "Title": "Natural Mystic",
+    "Date": "1999",
+    "Type": "Album",
+    "Style": "Reggae",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src='https://dn710205.ca.archive.org/0/items/mbid-d0b34a0f-99cd-42ae-b181-9956d3d56358/mbid-d0b34a0f-99cd-42ae-b181-9956d3d56358-36128985628_thumb500.jpg' width='150'>",
+    "Artist": "Fonky Family",
+    "Title": "Si Dieu veut…",
+    "Date": "1998",
+    "Type": "Album",
+    "Style": "Rap Fr",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src='https://dn710800.ca.archive.org/0/items/mbid-b0f4e206-200e-4319-a7a9-9bb35c6ca3f5/mbid-b0f4e206-200e-4319-a7a9-9bb35c6ca3f5-1534552799_thumb500.jpg' width='150'>",
+    "Artist": "Stomy Bugsy",
+    "Title": "Le calibre qu'il te faut",
+    "Date": "1996",
+    "Type": "Album",
+    "Style": "Rap Fr",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src='https://static.fnac-static.com/multimedia/Images/FR/NR/95/81/db/14385557/1507-1/tsp20220510175122/Money-For-Nothing.jpg' width='150'>",
+    "Artist": "Dire Straits",
+    "Title": "Money For Nothing",
+    "Date": "1988",
+    "Type": "Album",
+    "Style": "Rock",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKGNwvvRLlqiPFLc4MFhgVRJS6GOdHSNUqgdhFHLAQ6A&s=10' width='150'>",
+    "Artist": "Oasis",
+    "Title": "(What’s the Story) Morning Glory?",
+    "Date": "1995",
+    "Type": "Album",
+    "Style": "Rock",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRX2QqRNncNDnlbSN3hGtB5-4l4v2nEmtgHwWjhh20AMA&s=10' width='150'>",
+    "Artist": "Eminem",
+    "Title": "The Marshall Mather's LP",
+    "Date": "2000",
+    "Type": "Album",
+    "Style": "Hip-Hop",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src='https://dn710609.ca.archive.org/0/items/mbid-bc1a8329-d01f-46e6-bbd3-c21a196c4e3f/mbid-bc1a8329-d01f-46e6-bbd3-c21a196c4e3f-3452490608_thumb500.jpg' width='150'>",
+    "Artist": "Will Smith",
+    "Title": "Big Willie Style",
+    "Date": "1997",
+    "Type": "Album",
+    "Style": "Hip-Hop",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT73y5f8JbRzApDVt3-qtwuJuavv1dX_236y2ruz__U2A&s=10' width='150'>",
+    "Artist": "Kheops",
+    "Title": "Sad Hill",
+    "Date": "1997",
+    "Type": "Album",
+    "Style": "Rap Fr",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn1Ke6F-xcj8SKIegyjxRo4U5k7KYs5W47ITquHZpG8g&s=10' width='150'>",
+    "Artist": "Lord Kossity",
+    "Title": "Everlord",
+    "Date": "2000",
+    "Type": "Album",
+    "Style": "Rap Fr",
+    "Cover": "Semi-Soft"
+  },
+  {
+    "Photo": "<img src='https://dn721601.ca.archive.org/0/items/mbid-bc074b10-2337-4c31-989d-eb13bd016774/mbid-bc074b10-2337-4c31-989d-eb13bd016774-30964741029_thumb500.jpg' width='150'>",
+    "Artist": "MC Solaar",
+    "Title": "Cinquième as",
+    "Date": "2001",
+    "Type": "Album",
+    "Style": "Rap Fr",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src='https://dn710701.ca.archive.org/0/items/mbid-d6c866bf-1bab-4c35-b538-d4b42c0d93ed/mbid-d6c866bf-1bab-4c35-b538-d4b42c0d93ed-1751206767_thumb500.jpg' width='150'>",
+    "Artist": "Suprême NTM",
+    "Title": "Suprême NTM",
+    "Date": "1998",
+    "Type": "Album",
+    "Style": "Rap Fr",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src='https://dn710605.ca.archive.org/0/items/mbid-571fb049-c538-4873-bb93-aea3bb8abc61/mbid-571fb049-c538-4873-bb93-aea3bb8abc61-1150631899_thumb500.jpg' width='150'>",
+    "Artist": "Suprême NTM",
+    "Title": "Paris sous les bombes",
+    "Date": "1996",
+    "Type": "Album",
+    "Style": "Rap Fr",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src='https://dn710607.ca.archive.org/0/items/mbid-1c3925e9-1526-4fed-acc0-b4fb6e070e95/mbid-1c3925e9-1526-4fed-acc0-b4fb6e070e95-11694393369_thumb500.jpg' width='150'>",
+    "Artist": "Various Artists",
+    "Title": "Ma 6‐T va crack‐er",
+    "Date": "1997",
+    "Type": "Album",
+    "Style": "Rap Fr",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src='https://m.media-amazon.com/images/I/81dj7kIJ6mL._UF894,1000_QL80_.jpg' width='150'>",
+    "Artist": "Passi",
+    "Title": "Tentations",
+    "Date": "1997",
+    "Type": "Album",
+    "Style": "Rap Fr",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src='https://dn721806.ca.archive.org/0/items/mbid-82652ea9-d87d-4e4a-9a21-bfdbbb99d47e/mbid-82652ea9-d87d-4e4a-9a21-bfdbbb99d47e-31998131585_thumb500.jpg' width='150'>",
+    "Artist": "113",
+    "Title": "Les Princes de la ville",
+    "Date": "2000",
+    "Type": "Album",
+    "Style": "Rap Fr",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src='https://dn710605.ca.archive.org/0/items/mbid-e5d8ea40-c651-47cf-9d52-d4f86bc7cf4c/mbid-e5d8ea40-c651-47cf-9d52-d4f86bc7cf4c-34327165662_thumb500.jpg' width='150'>",
+    "Artist": "Cercle Rouge",
+    "Title": "16'30 contre la censure",
+    "Date": "1999",
+    "Type": "Single",
+    "Style": "Rap Fr",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src='https://static.fnac-static.com/multimedia/Images/FR/NR/df/89/2c/19696095/1520-1/tsp20260107094031/Le-Poion-Rouge-Edition-Limitee-Vinyle-Rouge-et-Vert.jpg' width='150'>",
+    "Artist": "Disiz La Peste",
+    "Title": "Le Poisson rouge",
+    "Date": "2000",
+    "Type": "Album",
+    "Style": "Rap Fr",
+    "Cover": "Hard"
+  },
+  {
+    "Photo": "<img src='https://dn710709.ca.archive.org/0/items/mbid-078ed081-294a-458e-93e7-477fb3125a0c/mbid-078ed081-294a-458e-93e7-477fb3125a0c-1534567587_thumb500.jpg' width='150'>",
+    "Artist": "Stomy Bugsy",
+    "Title": "Trop jeune pour mourir",
+    "Date": "2000",
+    "Type": "Album",
+    "Style": "Rap Fr",
+    "Cover": "Hard"
+  }
+]
