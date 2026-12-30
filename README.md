@@ -19,7 +19,7 @@ Key features include:
 * **Data Storage:** Flat JSON files (`data.json` per category)
 * **Automation:** GitHub Actions & Python (scheduled daily JSON backups with rolling retention & automated broken image checker)
 
-> [!WARNING]
+> [!WARNING] 
 > **Self-Hosting Notice:** This repository is tailored for my personal setup. If you fork or clone this project to use it for your own collection, you will need to update hardcoded repository paths (`/Collec/`) and GitHub Pages URLs across the stylesheets, scripts, and PWA manifest to make it functional.
 
 ## License
